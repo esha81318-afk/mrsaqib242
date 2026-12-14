@@ -432,7 +432,7 @@ export function extractSessionToken(req: NextApiRequest): string | null {
  */
 export async function getAdminRecord(): Promise<AdminRecordResult> {
   const isProd = process.env.NODE_ENV === 'production';
-  const clientToUse = isSupabaseAdminConfigured() ? supabaseAdmin : isSupabaseConfigured() ? supabase : null;
+  const clientToUse = isSupabaseAdminConfigured() ? supabaseAdmin : !isProd && isSupabaseConfigured() ? supabase : null;
 
   if (clientToUse) {
     try {
