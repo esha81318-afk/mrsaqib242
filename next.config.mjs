@@ -82,7 +82,32 @@ const nextConfig = {
       },
       {
         source: '/saqib-bot',
-        destination: '/bot',
+        destination: 'https://www.botmd.site/',
+        permanent: true,
+      },
+      {
+        source: '/pair',
+        destination: 'https://www.botmd.site/',
+        permanent: true,
+      },
+      {
+        source: '/saqib-md',
+        destination: 'https://www.botmd.site/',
+        permanent: true,
+      },
+      {
+        source: '/referral',
+        destination: 'https://www.botmd.site/',
+        permanent: true,
+      },
+      {
+        source: '/giveaway',
+        destination: 'https://www.botmd.site/',
+        permanent: true,
+      },
+      {
+        source: '/r/:username',
+        destination: 'https://www.botmd.site/',
         permanent: true,
       },
     ];
