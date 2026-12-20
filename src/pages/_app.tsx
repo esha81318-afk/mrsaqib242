@@ -3,7 +3,7 @@ import type { AppProps } from 'next/app';
 import Head from 'next/head';
 import Script from 'next/script';
 import { useRouter } from 'next/router';
-import { Inter, Plus_Jakarta_Sans, Alex_Brush, Bodoni_Moda } from 'next/font/google';
+import { Inter, Plus_Jakarta_Sans, Alex_Brush, Playfair_Display } from 'next/font/google';
 import { GoogleAnalytics } from '@next/third-parties/google';
 import { AnalyticsTracker } from '../components/AnalyticsTracker';
 
@@ -28,7 +28,7 @@ const alexBrush = Alex_Brush({
   variable: '--font-cursive',
 });
 
-const bodoniModa = Bodoni_Moda({
+const bodoniModa = Playfair_Display({
   weight: ['400', '700'],
   subsets: ['latin'],
   display: 'swap',
