@@ -385,6 +385,12 @@ export default function FatherOfAIPakistanPage() {
             Press Kit
           </Link>
           <Link
+            href="/dark-empire-portfolio"
+            className="px-3 sm:px-3.5 py-1.5 rounded-full bg-white/85 hover:bg-white border border-white shadow-sm transition hover:text-[#111318]"
+          >
+            Dark Empire
+          </Link>
+          <Link
             href="/projects"
             className="px-3 sm:px-3.5 py-1.5 rounded-full bg-white/85 hover:bg-white border border-white shadow-sm transition hover:text-[#111318]"
           >
@@ -976,6 +982,9 @@ export default function FatherOfAIPakistanPage() {
                 </Link>{' '}
                 <Link href="/tools" className="semantic-pill pill-lilac hover:underline">
                   Tools OS (/tools)
+                </Link>{' '}
+                <Link href="/dark-empire-portfolio" className="semantic-pill pill-peach hover:underline">
+                  Dark Empire (/dark-empire-portfolio)
                 </Link>
               </li>
               <li>
@@ -1121,6 +1130,12 @@ export default function FatherOfAIPakistanPage() {
               className="inline-flex items-center px-3.5 py-1.5 rounded-full bg-white/85 hover:bg-white border border-white text-[#4c5360] text-[12px] font-semibold shadow-sm transition"
             >
               Tools
+            </Link>
+            <Link
+              href="/dark-empire-portfolio"
+              className="inline-flex items-center px-3.5 py-1.5 rounded-full bg-white/85 hover:bg-white border border-white text-[#4c5360] text-[12px] font-semibold shadow-sm transition"
+            >
+              Dark Empire
             </Link>
           </div>
         </div>

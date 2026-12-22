@@ -3,9 +3,14 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.mrsaqib.me/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.mrsaqib.me/images/dark-empire/saqib-empire-portrait.jpg</image:loc>
+      <image:title>Muhammad Saqib (Mr Saqib / mrsaqib242) — Dark Empire Portfolio Portrait</image:title>
+      <image:caption>Muhammad Saqib (Mr Saqib) Dark Empire Signature Portrait — Official Developer Portfolio</image:caption>
+    </image:image>
     <image:image>
       <image:loc>https://www.mrsaqib.me/avatar.png</image:loc>
       <image:title>Muhammad Saqib (Mr Saqib) Official Portrait</image:title>
@@ -72,6 +77,32 @@
       <image:loc>https://ik.imagekit.io/mrsaqib/mrsaqib242-img1_yPzIc8MWvY.png</image:loc>
       <image:title>Muhammad Saqib (mrsaqib242) — AI Engineering &amp; Tools Pakistan</image:title>
       <image:caption>Who Is the Father of AI in Pakistan? Muhammad Saqib (mrsaqib242) AI Systems Hub</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.mrsaqib.me/dark-empire-portfolio</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://www.mrsaqib.me/images/dark-empire/saqib-empire-portrait.jpg</image:loc>
+      <image:title>Dark Empire Portfolio — Saqib Empire Signature Portrait</image:title>
+      <image:caption>Official Dark Empire Portfolio featuring Salar x Saqib and Founding Friend Zakier on www.mrsaqib.me</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mrsaqib.me/images/dark-empire/saqib-x-salu-dark-empire.jpg</image:loc>
+      <image:title>Saqib x Salu — Dark Empire EGO 295 Poster</image:title>
+      <image:caption>Salar x Saqib (Saqib x Salu) — Same Vibe, Same Goal, Forever</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mrsaqib.me/images/dark-empire/salar-x-saqib-brothers-by-attitude.jpg</image:loc>
+      <image:title>Salar x Saqib — Friends by Choice, Brothers by Attitude</image:title>
+      <image:caption>Fathers of Dark Empire — Saqib x Salu official poster</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mrsaqib.me/images/dark-empire/dark-empire-saqib-x-salu-rooftop.jpg</image:loc>
+      <image:title>Dark Empire Rooftop Edition — Saqib &amp; Salu</image:title>
+      <image:caption>Dark Empire Portfolio visual gallery — Salar x Saqib &amp; Zakier</image:caption>
     </image:image>
   </url>
   <url>

@@ -446,6 +446,13 @@ export default function WebDeveloperGojraPage() {
               <ArrowRight className="w-3 h-3" />
             </Link>
             <Link
+              href="/dark-empire-portfolio"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-[#111318] text-white border border-slate-800 hover:bg-[#232732] transition"
+            >
+              <span>Dark Empire Portfolio</span>
+              <ArrowRight className="w-3 h-3" />
+            </Link>
+            <Link
               href="/tools"
               className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-[#f4f6fa] text-[#111318] border border-slate-200 hover:bg-slate-200/60 transition"
             >

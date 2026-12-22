@@ -69,13 +69,25 @@ export default function MyApp({ Component, pageProps }: AppProps) {
         "url": "https://www.mrsaqib.me",
         "name": "Mr Saqib (Muhammad Saqib) Developer Portfolio",
         "alternateName": ["Mr Saqib", "mrsaqib242", "Saqib 242", "Saqib Visuals", "mrsaqib.me"],
-        "image": {
-          "@type": "ImageObject",
-          "@id": "https://www.mrsaqib.me/#portrait",
-          "url": "https://www.mrsaqib.me/avatar.png",
-          "contentUrl": "https://www.mrsaqib.me/avatar.png",
-          "caption": "Muhammad Saqib (Mr Saqib / mrsaqib242) Official Portrait"
-        },
+        "image": [
+          {
+            "@type": "ImageObject",
+            "@id": "https://www.mrsaqib.me/#portrait",
+            "url": "https://www.mrsaqib.me/avatar.png",
+            "contentUrl": "https://www.mrsaqib.me/avatar.png",
+            "caption": "Muhammad Saqib (Mr Saqib / mrsaqib242) Official Portrait"
+          },
+          {
+            "@type": "ImageObject",
+            "@id": "https://www.mrsaqib.me/#dark-empire-portrait",
+            "url": "https://www.mrsaqib.me/images/dark-empire/saqib-empire-portrait.jpg",
+            "contentUrl": "https://www.mrsaqib.me/images/dark-empire/saqib-empire-portrait.jpg",
+            "width": 1158,
+            "height": 1358,
+            "encodingFormat": "image/jpeg",
+            "caption": "Muhammad Saqib (Mr Saqib / mrsaqib242) — Dark Empire Portfolio Signature Portrait"
+          }
+        ],
         "publisher": { "@id": "https://www.mrsaqib.me/#person" }
       },
       {
@@ -84,9 +96,11 @@ export default function MyApp({ Component, pageProps }: AppProps) {
         "name": "Muhammad Saqib",
         "givenName": "Muhammad",
         "familyName": "Saqib",
-        "alternateName": ["Mr Saqib", "mrsaqib242", "Saqib 242", "Saqib Dev", "Saqib Visuals", "mr_saqib242"],
+        "alternateName": ["Mr Saqib", "mrsaqib242", "Saqib 242", "Saqib Dev", "Saqib Visuals", "mr_saqib242", "Salar x Saqib"],
         "image": [
+          { "@id": "https://www.mrsaqib.me/#dark-empire-portrait" },
           { "@id": "https://www.mrsaqib.me/#portrait" },
+          "https://www.mrsaqib.me/images/dark-empire/saqib-empire-portrait.jpg",
           "https://www.mrsaqib.me/avatar.png",
           "https://ik.imagekit.io/mrsaqib/mrsaqib242-img1_yPzIc8MWvY.png"
         ],

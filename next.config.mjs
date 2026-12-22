@@ -66,6 +66,21 @@ const nextConfig = {
         permanent: true,
       },
       {
+        source: '/fathers-of-dark-empire',
+        destination: '/dark-empire-portfolio',
+        permanent: true,
+      },
+      {
+        source: '/dark-empire',
+        destination: '/dark-empire-portfolio',
+        permanent: true,
+      },
+      {
+        source: '/salar-x-saqib',
+        destination: '/dark-empire-portfolio',
+        permanent: true,
+      },
+      {
         source: '/ai-in-pakistan',
         destination: '/father-of-ai-in-pakistan',
         permanent: true,
