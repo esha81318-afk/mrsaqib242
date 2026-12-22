@@ -82,8 +82,8 @@
   <url>
     <loc>https://www.mrsaqib.me/dark-empire-portfolio</loc>
     <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.95</priority>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
     <image:image>
       <image:loc>https://www.mrsaqib.me/images/dark-empire/saqib-empire-portrait.jpg</image:loc>
       <image:title>Dark Empire Portfolio — Saqib Empire Signature Portrait</image:title>

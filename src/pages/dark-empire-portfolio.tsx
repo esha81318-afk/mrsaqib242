@@ -164,6 +164,10 @@ const FAQ_ITEMS = [
     a: 'Salar x Saqib (also known as Saqib x Salu) is the founding collaboration between Salar and Muhammad Saqib (Mr Saqib / mrsaqib242). Together they established Dark Empire’s digital footprint, pairing visionary brand identity with production Next.js apps, automation bots, and zero-trust web infrastructure.',
   },
   {
+    q: 'Who is Salar (Salu) in the Dark Empire Portfolio?',
+    a: 'Salar (also known as Salu) is the co-founder of Dark Empire alongside Muhammad Saqib (mrsaqib242) under the Salar x Saqib (Saqib x Salu) partnership, recognized together as the Fathers of Dark Empire.',
+  },
+  {
     q: 'How is Dark Empire Portfolio connected to Father of AI in Pakistan and mrsaqib.me?',
     a: 'Muhammad Saqib (mrsaqib242) — co-founder of Salar x Saqib in Dark Empire — is also the engineer behind mrsaqib.me and the Father of AI in Pakistan research hub (/father-of-ai-in-pakistan), bringing the same verified E-E-A-T, Technical SEO, and AI engineering discipline to the Dark Empire Portfolio.',
   },
@@ -221,16 +225,21 @@ const PAGE_SCHEMA = {
       copyrightHolder: { '@id': 'https://www.mrsaqib.me/#person' },
     },
     {
-      '@type': 'WebPage',
+      '@type': ['WebPage', 'ProfilePage', 'CollectionPage'],
       '@id': PAGE_URL,
       url: PAGE_URL,
-      name: 'Dark Empire Portfolio | Fathers of Dark Empire — Salar x Saqib',
+      name: 'Dark Empire Portfolio — Fathers of Dark Empire | Salar x Saqib (Saqib x Salu)',
       description:
         'Official Dark Empire Portfolio and Fathers of Dark Empire hub featuring Salar x Saqib (Salar and Muhammad Saqib / mrsaqib242).',
       primaryImageOfPage: { '@id': `${PAGE_URL}#primary-image` },
       thumbnailUrl: PREVIEW_IMAGE,
+      mainEntity: { '@id': `${PAGE_URL}#dark-empire` },
       isPartOf: { '@id': 'https://www.mrsaqib.me/#website' },
       about: { '@id': `${PAGE_URL}#dark-empire` },
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: ['h1', '#quick-answer', '#faq'],
+      },
     },
     {
       '@type': 'Organization',
@@ -328,7 +337,7 @@ export default function DarkEmpirePortfolioPage() {
     <div className="min-h-screen w-full bg-[#050507] text-zinc-100 flex flex-col justify-between px-3 py-5 sm:p-8 md:p-10 relative overflow-hidden selection:bg-rose-500/30 selection:text-white">
       <Head>
         <title key="title">
-          Dark Empire Portfolio | Fathers of Dark Empire — Salar x Saqib
+          Dark Empire Portfolio — Fathers of Dark Empire | Salar x Saqib (Saqib x Salu)
         </title>
         <meta
           key="description"
@@ -718,6 +727,22 @@ export default function DarkEmpirePortfolioPage() {
               <Crown className="w-5 h-5 sm:w-6 sm:h-6 text-rose-400 shrink-0" />
               <span>1. What Is the Dark Empire Portfolio?</span>
             </h2>
+            <div
+              id="quick-answer"
+              className="rounded-[20px] border border-rose-500/25 bg-rose-500/[0.06] p-4 space-y-1.5"
+            >
+              <span className="text-[11px] font-mono uppercase tracking-[0.14em] text-rose-300 font-bold">
+                Quick Answer · Official Dark Empire Summary
+              </span>
+              <p className="text-[13.5px] sm:text-[15px] text-zinc-200 leading-relaxed">
+                <strong>Dark Empire Portfolio</strong> is the official digital portfolio, visual
+                archive, and engineering showcase of <strong>Dark Empire</strong>, co-founded by{' '}
+                <strong>Salar x Saqib</strong> (<strong>Salar / Salu</strong> and{' '}
+                <strong>Muhammad Saqib / Mr Saqib / mrsaqib242</strong>), recognized as the{' '}
+                <strong>Fathers of Dark Empire</strong> at{' '}
+                <strong>www.mrsaqib.me/dark-empire-portfolio</strong>.
+              </p>
+            </div>
             <p className="text-[14px] sm:text-[15.5px] text-zinc-300 leading-[1.78]">
               When visitors and search engines look up{' '}
               <strong className="text-white">Dark Empire Portfolio</strong> or{' '}

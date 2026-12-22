@@ -100,6 +100,7 @@ const schemaData = [
       'Google Gemini AI Integration'
     ],
     sameAs: [
+      'https://www.mrsaqib.me/dark-empire-portfolio',
       'https://github.com/mr-saqib-242',
       'https://github.com/mrsaqib242',
       'https://github.com/techai342',
@@ -392,6 +393,15 @@ export default function PressKitPage() {
               <div className="grid grid-cols-1 sm:grid-cols-3 p-4 gap-2 text-xs">
                 <span className="font-mono font-bold text-zinc-400 uppercase">Legal Name</span>
                 <span className="sm:col-span-2 text-white font-medium">Muhammad Saqib</span>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-3 p-4 gap-2 text-xs">
+                <span className="font-mono font-bold text-zinc-400 uppercase">Dark Empire Collective</span>
+                <span className="sm:col-span-2 text-zinc-300">
+                  Co-Founder of{' '}
+                  <Link href="/dark-empire-portfolio" className="text-rose-400 hover:underline font-semibold">
+                    Dark Empire Portfolio (Fathers of Dark Empire · Salar x Saqib)
+                  </Link>
+                </span>
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-3 p-4 gap-2 text-xs">
                 <span className="font-mono font-bold text-zinc-400 uppercase">Public Handles &amp; Aliases</span>

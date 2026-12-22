@@ -68,7 +68,7 @@ export default function MyApp({ Component, pageProps }: AppProps) {
         "@id": "https://www.mrsaqib.me/#website",
         "url": "https://www.mrsaqib.me",
         "name": "Mr Saqib (Muhammad Saqib) Developer Portfolio",
-        "alternateName": ["Mr Saqib", "mrsaqib242", "Saqib 242", "Saqib Visuals", "mrsaqib.me"],
+        "alternateName": ["Mr Saqib", "mrsaqib242", "Saqib 242", "Saqib Visuals", "Dark Empire Portfolio", "mrsaqib.me"],
         "image": [
           {
             "@type": "ImageObject",
@@ -118,7 +118,14 @@ export default function MyApp({ Component, pageProps }: AppProps) {
           "addressRegion": "Punjab",
           "addressCountry": "PK"
         },
+        "memberOf": {
+          "@type": "Organization",
+          "name": "Dark Empire",
+          "alternateName": ["Dark Empire Portfolio", "Fathers of Dark Empire", "Salar x Saqib"],
+          "url": "https://www.mrsaqib.me/dark-empire-portfolio"
+        },
         "sameAs": [
+          "https://www.mrsaqib.me/dark-empire-portfolio",
           "https://github.com/mr-saqib-242",
           "https://github.com/mrsaqib242",
           "https://github.com/techai342",
