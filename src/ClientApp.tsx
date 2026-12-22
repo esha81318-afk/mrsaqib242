@@ -677,7 +677,7 @@ export default function App() {
               <Link
                 href="/dark-empire-portfolio"
                 className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-zinc-950 hover:bg-zinc-900 border border-rose-500/40 text-white text-[11px] font-bold uppercase tracking-[0.14em] transition-colors"
-                title="Dark Empire Portfolio — Fathers of Dark Empire (Salar x Saqib &amp; Zakier)"
+                title="Dark Empire Portfolio — Fathers of Dark Empire (Salar x Saqib)"
               >
                 <Crown size={13} className="text-rose-400 shrink-0" />
                 <span>Dark Empire Portfolio</span>

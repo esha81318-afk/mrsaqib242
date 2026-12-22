@@ -91,7 +91,7 @@ A: He provides custom Next.js full-stack web applications, e-commerce storefront
 A: Direct contact is conducted via official WhatsApp & Phone at +92 347 8936242 (03478936242) and email at mrsaqib242242@gmail.com.
 
 ### Q: What is the Dark Empire Portfolio (Fathers of Dark Empire)?
-A: The Dark Empire Portfolio (https://www.mrsaqib.me/dark-empire-portfolio) is the official digital dossier and portfolio of Dark Empire, led by **Salar x Saqib** (Salar and Muhammad Saqib / mrsaqib242) alongside their trusted founding friend **Zakier**, known collectively as the Fathers of Dark Empire.
+A: The Dark Empire Portfolio (https://www.mrsaqib.me/dark-empire-portfolio) is the official digital dossier and portfolio of Dark Empire, led by **Salar x Saqib** (Salar and Muhammad Saqib / mrsaqib242), known as the Fathers of Dark Empire.
 
 ---
 
@@ -99,7 +99,7 @@ A: The Dark Empire Portfolio (https://www.mrsaqib.me/dark-empire-portfolio) is t
 - Web Developer in Gojra Desk: https://www.mrsaqib.me/web-developer-gojra
 - Press Kit & Verified Facts: https://www.mrsaqib.me/press
 - Father of AI in Pakistan Research Guide: https://www.mrsaqib.me/father-of-ai-in-pakistan
-- Dark Empire Portfolio (Fathers of Dark Empire — Salar x Saqib & Zakier): https://www.mrsaqib.me/dark-empire-portfolio
+- Dark Empire Portfolio (Fathers of Dark Empire — Salar x Saqib): https://www.mrsaqib.me/dark-empire-portfolio
 - Archival AI Research Mirror: https://saqibxai.vercel.app/
 - Main Developer Portfolio: https://www.mrsaqib.me/
 - Projects Showcase: https://www.mrsaqib.me/projects

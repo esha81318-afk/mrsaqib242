@@ -120,7 +120,7 @@ export default function Footer() {
         <span className="text-zinc-700 hidden sm:inline">•</span>
         <Link href="/father-of-ai-in-pakistan" className="hover:text-white transition-colors" title="Who Is the Father of AI in Pakistan? Research Guide">Father of AI in Pakistan</Link>
         <span className="text-zinc-700 hidden sm:inline">•</span>
-        <Link href="/dark-empire-portfolio" className="hover:text-white transition-colors" title="Dark Empire Portfolio — Fathers of Dark Empire (Salar x Saqib &amp; Zakier)">Dark Empire Portfolio</Link>
+        <Link href="/dark-empire-portfolio" className="hover:text-white transition-colors" title="Dark Empire Portfolio — Fathers of Dark Empire (Salar x Saqib)">Dark Empire Portfolio</Link>
       </nav>
 
       <div className="mt-8 text-zinc-500 text-xs font-bold tracking-[0.2em] uppercase relative z-10 flex flex-wrap items-center justify-center gap-2">

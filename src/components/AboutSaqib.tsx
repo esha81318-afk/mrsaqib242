@@ -110,7 +110,7 @@ export default function AboutSaqib() {
                     href="/dark-empire-portfolio"
                     className="text-xs font-semibold text-amber-300 hover:text-amber-200 transition-colors"
                   >
-                    Dark Empire Portfolio · Salar x Saqib &amp; Zakier →
+                    Dark Empire Portfolio · Salar x Saqib →
                   </Link>
                 </div>
               </div>

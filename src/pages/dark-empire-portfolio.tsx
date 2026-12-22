@@ -15,7 +15,6 @@ import {
   ShieldCheck,
   Sparkles,
   Terminal,
-  Users,
   X,
   Zap,
 } from 'lucide-react';
@@ -42,7 +41,7 @@ const EMPIRE_GALLERY: EmpireGalleryItem[] = [
     src: '/images/dark-empire/saqib-empire-portrait.jpg',
     title: 'Saqib · Empire Crown Portrait',
     tag: 'Dark Empire Signature',
-    alt: 'Saqib Dark Empire Portfolio portrait with Empire emblem — Salar x Saqib and Zakier',
+    alt: 'Saqib Dark Empire Portfolio portrait with Empire emblem — Salar x Saqib',
     caption: 'Official Dark Empire signature portrait — Saqib (mrsaqib242).',
   },
   {
@@ -72,7 +71,7 @@ const EMPIRE_GALLERY: EmpireGalleryItem[] = [
 ];
 
 interface FounderProfile {
-  id: 'salar' | 'saqib' | 'zakier';
+  id: 'salar' | 'saqib';
   name: string;
   alias: string;
   roleTitle: string;
@@ -88,14 +87,14 @@ const FOUNDERS: FounderProfile[] = [
   {
     id: 'salar',
     name: 'Salar',
-    alias: 'Salar · Co-Father of Dark Empire',
+    alias: 'Salar (Salu) · Co-Father of Dark Empire',
     roleTitle: 'Co-Founder & Dark Empire Architect',
     badge: 'Salar x Saqib',
     accentBorder: 'border-rose-500/35 hover:border-rose-400/60',
     accentBadge: 'bg-rose-500/15 text-rose-300 border-rose-500/30',
     accentText: 'text-rose-400',
     summary:
-      'Co-creator of the Salar x Saqib alliance and a foundational pillar among the Fathers of Dark Empire — driving creative vision, brotherhood unity, and high-impact digital identity.',
+      'Co-creator of the Salar x Saqib (Saqib x Salu) alliance and a foundational pillar among the Fathers of Dark Empire — driving creative vision, brotherhood unity, and high-impact digital identity.',
     highlights: [
       'Co-Founder of Salar x Saqib',
       'Dark Empire Vision & Strategy',
@@ -117,23 +116,6 @@ const FOUNDERS: FounderProfile[] = [
       'Next.js, Heavy Backend & Supabase RLS',
       'Technical SEO, AEO & Zero-Trust Security',
       'Saqib MD Bot & Applied Generative AI',
-    ],
-  },
-  {
-    id: 'zakier',
-    name: 'Zakier',
-    alias: 'Zakier · Core Friend & Empire Pillar',
-    roleTitle: 'Founding Friend & Trusted Strategist',
-    badge: 'Core Brotherhood',
-    accentBorder: 'border-cyan-500/35 hover:border-cyan-400/60',
-    accentBadge: 'bg-cyan-500/15 text-cyan-300 border-cyan-500/30',
-    accentText: 'text-cyan-400',
-    summary:
-      'Close confidant and indispensable friend of Salar x Saqib inside the Dark Empire circle — representing loyalty, ground-level coordination, and the core friendship that defines Dark Empire.',
-    highlights: [
-      'Trusted Founding Friend of Salar x Saqib',
-      'Dark Empire Core Circle & Operations',
-      'Brotherhood Unity & Community Support',
     ],
   },
 ];
@@ -166,32 +148,20 @@ const ROSTER_MATRIX: RosterRow[] = [
     badgeClass: 'bg-amber-500/15 text-amber-300 border-amber-500/30',
     highlighted: true,
   },
-  {
-    member: 'Zakier',
-    title: 'Founding Friend & Core Pillar',
-    pillar: 'Brotherhood & Operations',
-    contribution:
-      'Key friend and trusted ally of Salar x Saqib, upholding Dark Empire’s loyalty, collaboration, and community culture.',
-    badgeClass: 'bg-cyan-500/15 text-cyan-300 border-cyan-500/30',
-  },
 ];
 
 const FAQ_ITEMS = [
   {
     q: 'What is the Dark Empire Portfolio?',
-    a: 'The Dark Empire Portfolio is the official digital showcase and founding archive of Dark Empire, led by the Salar x Saqib duo alongside their core founding friend Zakier, published on www.mrsaqib.me/dark-empire-portfolio. It unites Dark Empire’s brotherhood story with full-stack Next.js engineering, heavy backend systems, cyber security, and AI tools.',
+    a: 'The Dark Empire Portfolio is the official digital showcase and founding archive of Dark Empire, led by the Salar x Saqib (Saqib x Salu) duo and published on www.mrsaqib.me/dark-empire-portfolio. It unites Dark Empire’s brotherhood story with full-stack Next.js engineering, heavy backend systems, cyber security, and AI tools.',
   },
   {
     q: 'Who are the Fathers of Dark Empire?',
-    a: 'The Fathers of Dark Empire are Salar and Muhammad Saqib (known together as Salar x Saqib), supported by their trusted founding friend Zakier. Salar x Saqib co-founded the Dark Empire identity, combining leadership, creative direction, software architecture, and technical SEO.',
+    a: 'The Fathers of Dark Empire are Salar (Salu) and Muhammad Saqib (known together as Salar x Saqib). Together they co-founded the Dark Empire identity, combining leadership, creative direction, software architecture, and technical SEO.',
   },
   {
     q: 'Who is Salar x Saqib?',
-    a: 'Salar x Saqib is the founding collaboration between Salar and Muhammad Saqib (Mr Saqib / mrsaqib242). Together they established Dark Empire’s digital footprint, pairing visionary brand identity with production Next.js apps, automation bots, and zero-trust web infrastructure.',
-  },
-  {
-    q: 'Who is Zakier in the Dark Empire Portfolio?',
-    a: 'Zakier is the close friend and core founding circle member featured in the Dark Empire Portfolio alongside Salar x Saqib. He represents the brotherhood, trust, and ground-level teamwork behind Dark Empire.',
+    a: 'Salar x Saqib (also known as Saqib x Salu) is the founding collaboration between Salar and Muhammad Saqib (Mr Saqib / mrsaqib242). Together they established Dark Empire’s digital footprint, pairing visionary brand identity with production Next.js apps, automation bots, and zero-trust web infrastructure.',
   },
   {
     q: 'How is Dark Empire Portfolio connected to Father of AI in Pakistan and mrsaqib.me?',
@@ -207,14 +177,13 @@ const TOC_ITEMS = [
   { id: 'empire-roster-hub', num: 'DE', label: 'Fathers of Dark Empire' },
   { id: 'empire-gallery', num: 'PIC', label: 'Dark Empire Visuals' },
   { id: 'executive-summary', num: '01', label: 'Dark Empire Summary' },
-  { id: 'founding-matrix', num: '02', label: 'Salar x Saqib & Zakier' },
+  { id: 'founding-matrix', num: '02', label: 'Fathers Roster' },
   { id: 'salar-x-saqib', num: '03', label: 'Salar x Saqib Alliance' },
-  { id: 'zakier-circle', num: '04', label: 'Zakier — Founding Friend' },
-  { id: 'shipped-arsenal', num: '05', label: 'Empire Tech & Systems' },
-  { id: 'empire-timeline', num: '06', label: 'Dark Empire Timeline' },
-  { id: 'eeat-verification', num: '07', label: 'E-E-A-T Verification' },
-  { id: 'faq', num: '08', label: 'Dark Empire FAQ' },
-  { id: 'authorities', num: '09', label: 'Verified Cross-Links' },
+  { id: 'shipped-arsenal', num: '04', label: 'Empire Tech & Systems' },
+  { id: 'empire-timeline', num: '05', label: 'Dark Empire Timeline' },
+  { id: 'eeat-verification', num: '06', label: 'E-E-A-T Verification' },
+  { id: 'faq', num: '07', label: 'Dark Empire FAQ' },
+  { id: 'authorities', num: '08', label: 'Verified Cross-Links' },
 ];
 
 const PAGE_SCHEMA = {
@@ -247,7 +216,7 @@ const PAGE_SCHEMA = {
       encodingFormat: 'image/jpeg',
       representativeOfPage: true,
       caption:
-        'Muhammad Saqib (Mr Saqib / mrsaqib242) — Dark Empire Portfolio | Fathers of Dark Empire (Salar x Saqib & Zakier)',
+        'Muhammad Saqib (Mr Saqib / mrsaqib242) — Dark Empire Portfolio | Fathers of Dark Empire (Salar x Saqib)',
       creator: { '@id': 'https://www.mrsaqib.me/#person' },
       copyrightHolder: { '@id': 'https://www.mrsaqib.me/#person' },
     },
@@ -255,9 +224,9 @@ const PAGE_SCHEMA = {
       '@type': 'WebPage',
       '@id': PAGE_URL,
       url: PAGE_URL,
-      name: 'Dark Empire Portfolio | Fathers of Dark Empire — Salar x Saqib & Zakier',
+      name: 'Dark Empire Portfolio | Fathers of Dark Empire — Salar x Saqib',
       description:
-        'Official Dark Empire Portfolio and Fathers of Dark Empire hub featuring Salar x Saqib (Salar and Muhammad Saqib / mrsaqib242) alongside their trusted friend Zakier.',
+        'Official Dark Empire Portfolio and Fathers of Dark Empire hub featuring Salar x Saqib (Salar and Muhammad Saqib / mrsaqib242).',
       primaryImageOfPage: { '@id': `${PAGE_URL}#primary-image` },
       thumbnailUrl: PREVIEW_IMAGE,
       isPartOf: { '@id': 'https://www.mrsaqib.me/#website' },
@@ -272,7 +241,7 @@ const PAGE_SCHEMA = {
       logo: { '@id': `${PAGE_URL}#primary-image` },
       image: [{ '@id': `${PAGE_URL}#primary-image` }],
       description:
-        'Dark Empire is the creative and technical collective led by Salar x Saqib (Salar and Muhammad Saqib / mrsaqib242) together with their founding friend Zakier.',
+        'Dark Empire is the creative and technical collective led by Salar x Saqib (Salar and Muhammad Saqib / mrsaqib242).',
       founder: [
         {
           '@type': 'Person',
@@ -289,22 +258,17 @@ const PAGE_SCHEMA = {
           jobTitle: 'Co-Founder & Vision Architect (Salar x Saqib)',
         },
         { '@id': 'https://www.mrsaqib.me/#person' },
-        {
-          '@type': 'Person',
-          name: 'Zakier',
-          jobTitle: 'Founding Friend & Core Strategist',
-        },
       ],
     },
     {
       '@type': 'Article',
       '@id': `${PAGE_URL}#article`,
       headline:
-        'Dark Empire Portfolio | Fathers of Dark Empire — Salar x Saqib & Zakier',
+        'Dark Empire Portfolio | Fathers of Dark Empire — Salar x Saqib',
       alternativeHeadline:
-        'Official Dark Empire Portfolio featuring Salar x Saqib and Founding Friend Zakier',
+        'Official Dark Empire Portfolio featuring Salar x Saqib (Saqib x Salu)',
       description:
-        'Official Dark Empire Portfolio and Fathers of Dark Empire hub featuring Salar x Saqib (Salar and Muhammad Saqib / mrsaqib242) and their trusted friend Zakier — uniting brotherhood, full-stack Next.js engineering, cyber security, and AI systems.',
+        'Official Dark Empire Portfolio and Fathers of Dark Empire hub featuring Salar x Saqib (Salar and Muhammad Saqib / mrsaqib242) — uniting brotherhood, full-stack Next.js engineering, cyber security, and AI systems.',
       image: [
         { '@id': `${PAGE_URL}#primary-image` },
         PREVIEW_IMAGE,
@@ -331,13 +295,12 @@ const PAGE_SCHEMA = {
         { '@type': 'Thing', name: 'Dark Empire Portfolio' },
         { '@type': 'Thing', name: 'Fathers of Dark Empire' },
         { '@type': 'Thing', name: 'Salar x Saqib' },
-        { '@type': 'Thing', name: 'Zakier' },
+        { '@type': 'Thing', name: 'Saqib x Salu' },
         { '@id': 'https://www.mrsaqib.me/#person' },
       ],
       mentions: [
         { '@type': 'Person', name: 'Salar' },
         { '@type': 'Person', name: 'Muhammad Saqib' },
-        { '@type': 'Person', name: 'Zakier' },
         { '@type': 'Organization', name: 'Dark Empire' },
       ],
     },
@@ -357,7 +320,7 @@ const PAGE_SCHEMA = {
 };
 
 export default function DarkEmpirePortfolioPage() {
-  const [selectedId, setSelectedId] = useState<'salar' | 'saqib' | 'zakier'>('salar');
+  const [selectedId, setSelectedId] = useState<'salar' | 'saqib'>('salar');
   const [lightboxItem, setLightboxItem] = useState<EmpireGalleryItem | null>(null);
   const activeFounder = FOUNDERS.find((f) => f.id === selectedId) ?? FOUNDERS[0];
 
@@ -365,17 +328,17 @@ export default function DarkEmpirePortfolioPage() {
     <div className="min-h-screen w-full bg-[#050507] text-zinc-100 flex flex-col justify-between px-3 py-5 sm:p-8 md:p-10 relative overflow-hidden selection:bg-rose-500/30 selection:text-white">
       <Head>
         <title key="title">
-          Dark Empire Portfolio | Fathers of Dark Empire — Salar x Saqib &amp; Zakier
+          Dark Empire Portfolio | Fathers of Dark Empire — Salar x Saqib
         </title>
         <meta
           key="description"
           name="description"
-          content="Official Dark Empire Portfolio & Fathers of Dark Empire hub featuring Salar x Saqib (Salar and Muhammad Saqib / mrsaqib242) alongside their core friend Zakier. Full-stack Next.js systems, cyber security, AI tools & brotherhood archive."
+          content="Official Dark Empire Portfolio & Fathers of Dark Empire hub featuring Salar x Saqib (Salar and Muhammad Saqib / mrsaqib242). Full-stack Next.js systems, cyber security, AI tools & brotherhood archive."
         />
         <meta
           key="keywords"
           name="keywords"
-          content="Dark Empire Portfolio, Fathers of Dark Empire, Father of Dark Empire, Salar x Saqib, Saqib x Salu, Salar Saqib, Zakier, Dark Empire Zakier, Dark Empire Salar, Dark Empire Saqib, mrsaqib242, Mr Saqib, Dark Empire Pakistan"
+          content="Dark Empire Portfolio, Fathers of Dark Empire, Father of Dark Empire, Salar x Saqib, Saqib x Salu, Salar Saqib, Dark Empire Salar, Dark Empire Saqib, mrsaqib242, Mr Saqib, Dark Empire Pakistan"
         />
         <meta name="author" content="Salar x Saqib (Dark Empire) — Muhammad Saqib (mrsaqib242)" />
         <meta
@@ -397,17 +360,17 @@ export default function DarkEmpirePortfolioPage() {
         <meta
           key="og:site_name"
           property="og:site_name"
-          content="Dark Empire Portfolio · Salar x Saqib & Zakier"
+          content="Dark Empire Portfolio · Salar x Saqib"
         />
         <meta
           key="og:title"
           property="og:title"
-          content="Dark Empire Portfolio | Fathers of Dark Empire — Salar x Saqib & Zakier"
+          content="Dark Empire Portfolio | Fathers of Dark Empire — Salar x Saqib"
         />
         <meta
           key="og:description"
           property="og:description"
-          content="Explore the official Dark Empire Portfolio & Fathers of Dark Empire roster: Salar x Saqib and founding friend Zakier — digital architecture, AI tools & verified archive."
+          content="Explore the official Dark Empire Portfolio & Fathers of Dark Empire roster: Salar x Saqib (Saqib x Salu) — digital architecture, AI tools & verified archive."
         />
         <link key="image_src" rel="image_src" href={PREVIEW_IMAGE} />
         <meta name="thumbnail" content={PREVIEW_IMAGE} />
@@ -419,7 +382,7 @@ export default function DarkEmpirePortfolioPage() {
         <meta
           key="og:image:alt"
           property="og:image:alt"
-          content="Muhammad Saqib (Mr Saqib / mrsaqib242) — Dark Empire Portfolio | Salar x Saqib & Zakier"
+          content="Muhammad Saqib (Mr Saqib / mrsaqib242) — Dark Empire Portfolio | Salar x Saqib"
         />
         <meta property="og:locale" content="en_US" />
         <meta property="article:published_time" content={`${PUBLISHED_DATE}T00:00:00+05:00`} />
@@ -433,12 +396,12 @@ export default function DarkEmpirePortfolioPage() {
         <meta
           key="twitter:title"
           name="twitter:title"
-          content="Dark Empire Portfolio | Fathers of Dark Empire — Salar x Saqib & Zakier"
+          content="Dark Empire Portfolio | Fathers of Dark Empire — Salar x Saqib"
         />
         <meta
           key="twitter:description"
           name="twitter:description"
-          content="Official Dark Empire Portfolio featuring Salar x Saqib and friend Zakier — Fathers of Dark Empire digital showcase, AI tools & engineering archive."
+          content="Official Dark Empire Portfolio featuring Salar x Saqib — Fathers of Dark Empire digital showcase, AI tools & engineering archive."
         />
         <meta key="twitter:image" name="twitter:image" content={PREVIEW_IMAGE} />
         <meta
@@ -488,7 +451,7 @@ export default function DarkEmpirePortfolioPage() {
             <div className="flex items-center gap-2 mt-1.5 pl-1 sm:pl-2">
               <span className="w-2 h-2 rounded-full bg-rose-500 animate-pulse shrink-0" />
               <span className="text-[13.5px] sm:text-[16px] font-medium tracking-[-0.01em] text-zinc-400">
-                Fathers of Dark Empire · Salar x Saqib &amp; Zakier
+                Fathers of Dark Empire · Salar x Saqib
               </span>
             </div>
           </div>
@@ -496,7 +459,7 @@ export default function DarkEmpirePortfolioPage() {
           <p className="hidden sm:block max-w-[240px] text-[12px] leading-[1.5] font-medium text-zinc-400 text-right">
             Official Dark Empire Dossier.
             <br />
-            Salar x Saqib &amp; Friend Zakier.
+            Salar x Saqib · Saqib x Salu.
             <br />
             Powered by mrsaqib.me
           </p>
@@ -561,7 +524,7 @@ export default function DarkEmpirePortfolioPage() {
               <span>Fathers of Dark Empire · Official Index</span>
             </div>
             <span className="px-3 py-1 rounded-full bg-white/5 border border-white/10 text-zinc-400 text-[11px] font-mono">
-              Salar x Saqib · Zakier
+              Salar x Saqib · Saqib x Salu
             </span>
           </div>
 
@@ -575,10 +538,10 @@ export default function DarkEmpirePortfolioPage() {
               </h1>
               <p className="text-[14px] sm:text-[16.5px] text-zinc-300 leading-[1.7] max-w-3xl">
                 Welcome to the canonical <strong className="text-white">Dark Empire Portfolio</strong>{' '}
-                created by <strong className="text-rose-300">Salar x Saqib</strong> alongside their
-                trusted founding friend <strong className="text-cyan-300">Zakier</strong>. Built on
-                high-performance Next.js architecture, zero-trust security, and verified SEO/AEO
-                infrastructure at <span className="text-amber-300 font-semibold">www.mrsaqib.me</span>.
+                created by <strong className="text-rose-300">Salar x Saqib</strong> (also known as{' '}
+                <strong className="text-white">Saqib x Salu</strong>). Built on high-performance
+                Next.js architecture, zero-trust security, and verified SEO/AEO infrastructure at{' '}
+                <span className="text-amber-300 font-semibold">www.mrsaqib.me</span>.
               </p>
             </div>
 
@@ -598,7 +561,7 @@ export default function DarkEmpirePortfolioPage() {
           </div>
 
           {/* Interactive Member Selector */}
-          <div className="grid grid-cols-3 gap-2 sm:gap-3">
+          <div className="grid grid-cols-2 gap-2.5 sm:gap-3">
             {FOUNDERS.map((founder) => {
               const isActive = founder.id === selectedId;
               return (
@@ -763,11 +726,7 @@ export default function DarkEmpirePortfolioPage() {
               <span className="px-2.5 py-0.5 rounded-full bg-rose-500/15 border border-rose-500/30 text-rose-200 font-semibold">
                 Salar x Saqib
               </span>{' '}
-              founding partnership together with their dedicated friend{' '}
-              <span className="px-2.5 py-0.5 rounded-full bg-cyan-500/15 border border-cyan-500/30 text-cyan-200 font-semibold">
-                Zakier
-              </span>
-              .
+              founding partnership (<span className="text-amber-300 font-semibold">Saqib x Salu</span>).
             </p>
             <p className="text-[14px] sm:text-[15.5px] text-zinc-300 leading-[1.78]">
               Just like our{' '}
@@ -790,14 +749,12 @@ export default function DarkEmpirePortfolioPage() {
           >
             <h2 className="text-[20px] sm:text-[26px] font-bold tracking-[-0.03em] text-white flex items-center gap-2.5">
               <Layers className="w-5 h-5 sm:w-6 sm:h-6 text-amber-400 shrink-0" />
-              <span>2. Fathers of Dark Empire: Core Roster (Salar x Saqib &amp; Zakier)</span>
+              <span>2. Fathers of Dark Empire: Core Roster (Salar x Saqib)</span>
             </h2>
             <p className="text-[14px] sm:text-[15px] text-zinc-300 leading-[1.7]">
-              The Dark Empire circle is intentionally tight-knit: led by{' '}
-              <strong className="text-white">Salar</strong> and{' '}
+              Dark Empire is led by <strong className="text-white">Salar (Salu)</strong> and{' '}
               <strong className="text-white">Muhammad Saqib (mrsaqib242)</strong> as{' '}
-              <strong className="text-rose-300">Salar x Saqib</strong>, alongside their trusted
-              friend <strong className="text-cyan-300">Zakier</strong>.
+              <strong className="text-rose-300">Salar x Saqib</strong>.
             </p>
 
             {/* Mobile Stacked Cards */}
@@ -894,33 +851,14 @@ export default function DarkEmpirePortfolioPage() {
             </div>
           </section>
 
-          {/* SECTION 4 — ZAKIER */}
-          <section
-            id="zakier-circle"
-            className="scroll-mt-10 rounded-[26px] sm:rounded-[32px] border border-white/10 bg-zinc-950/75 p-5 sm:p-8 space-y-3.5"
-          >
-            <h2 className="text-[20px] sm:text-[26px] font-bold tracking-[-0.03em] text-white flex items-center gap-2.5">
-              <Users className="w-5 h-5 sm:w-6 sm:h-6 text-cyan-400 shrink-0" />
-              <span>4. Zakier: Core Friend &amp; Dark Empire Pillar</span>
-            </h2>
-            <p className="text-[14px] sm:text-[15px] text-zinc-300 leading-[1.78]">
-              Every strong empire stands on loyalty.{' '}
-              <strong className="text-cyan-300">Zakier</strong> is the trusted friend standing right
-              beside <strong className="text-white">Salar x Saqib</strong> inside Dark Empire —
-              keeping the inner circle grounded, united, and ready for every milestone. Within the
-              Dark Empire Portfolio, Zakier represents authentic friendship and real-world backing
-              beyond pure code.
-            </p>
-          </section>
-
-          {/* SECTION 5 — SHIPPED SYSTEMS & PORTFOLIO LINKS */}
+          {/* SECTION 4 — SHIPPED SYSTEMS & PORTFOLIO LINKS */}
           <section
             id="shipped-arsenal"
             className="scroll-mt-10 rounded-[26px] sm:rounded-[32px] border border-white/10 bg-zinc-950/75 p-5 sm:p-8 space-y-4"
           >
             <h2 className="text-[20px] sm:text-[26px] font-bold tracking-[-0.03em] text-white flex items-center gap-2.5">
               <Code2 className="w-5 h-5 sm:w-6 sm:h-6 text-amber-400 shrink-0" />
-              <span>5. Dark Empire Systems, Bots &amp; Live Platforms</span>
+              <span>4. Dark Empire Systems, Bots &amp; Live Platforms</span>
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-[12.5px] sm:text-[13.5px]">
               <Link
@@ -992,7 +930,7 @@ export default function DarkEmpirePortfolioPage() {
           >
             <h2 className="text-[20px] sm:text-[26px] font-bold tracking-[-0.03em] text-white flex items-center gap-2.5">
               <Flame className="w-5 h-5 sm:w-6 sm:h-6 text-rose-400 shrink-0" />
-              <span>6. Dark Empire Evolution &amp; Milestones</span>
+              <span>5. Dark Empire Evolution &amp; Milestones</span>
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-[13px] sm:text-[14px]">
               <div className="p-4 rounded-[20px] bg-white/[0.03] border border-white/10 space-y-1.5">
@@ -1001,7 +939,7 @@ export default function DarkEmpirePortfolioPage() {
                 </span>
                 <h3 className="font-bold text-white">Brotherhood &amp; Salar x Saqib</h3>
                 <p className="text-zinc-400 leading-relaxed">
-                  Salar and Muhammad Saqib formed the Salar x Saqib bond alongside Zakier, setting
+                  Salar and Muhammad Saqib formed the Salar x Saqib (Saqib x Salu) bond, setting
                   the foundation of the Dark Empire identity.
                 </p>
               </div>
@@ -1031,21 +969,21 @@ export default function DarkEmpirePortfolioPage() {
                 </span>
                 <h3 className="font-bold text-white">Canonical Dark Empire Portfolio</h3>
                 <p className="text-zinc-400 leading-relaxed">
-                  Published permanently at mrsaqib.me/dark-empire-portfolio honoring Salar x Saqib and
-                  Zakier as the Fathers of Dark Empire.
+                  Published permanently at mrsaqib.me/dark-empire-portfolio honoring Salar x Saqib
+                  as the Fathers of Dark Empire.
                 </p>
               </div>
             </div>
           </section>
 
-          {/* SECTION 7 — E-E-A-T VERIFICATION */}
+          {/* SECTION 6 — E-E-A-T VERIFICATION */}
           <section
             id="eeat-verification"
             className="scroll-mt-10 rounded-[26px] sm:rounded-[32px] border border-white/10 bg-zinc-950/75 p-5 sm:p-8 space-y-4"
           >
             <h2 className="text-[20px] sm:text-[26px] font-bold tracking-[-0.03em] text-white flex items-center gap-2.5">
               <ShieldCheck className="w-5 h-5 sm:w-6 sm:h-6 text-emerald-400 shrink-0" />
-              <span>7. E-E-A-T &amp; Entity Verification</span>
+              <span>6. E-E-A-T &amp; Entity Verification</span>
             </h2>
             <dl className="grid grid-cols-2 gap-2.5 sm:gap-4 text-[11.5px] sm:text-[13.5px]">
               <div className="min-w-0 p-3 sm:p-4 rounded-[20px] bg-white/[0.03] border border-white/10 space-y-1">
@@ -1077,19 +1015,19 @@ export default function DarkEmpirePortfolioPage() {
                   Trustworthiness
                 </dt>
                 <dd className="text-zinc-300 leading-relaxed pt-0.5 break-words">
-                  Clear attribution for Salar x Saqib and founding friend Zakier with direct contact.
+                  Clear attribution for Salar x Saqib with verified canonical links and direct contact.
                 </dd>
               </div>
             </dl>
           </section>
 
-          {/* SECTION 8 — FAQ */}
+          {/* SECTION 7 — FAQ */}
           <section
             id="faq"
             className="scroll-mt-10 rounded-[26px] sm:rounded-[32px] border border-white/10 bg-zinc-950/75 p-5 sm:p-8 space-y-4"
           >
             <h2 className="text-[20px] sm:text-[26px] font-bold tracking-[-0.03em] text-white">
-              8. Comprehensive FAQ (Dark Empire &amp; AEO Reference)
+              7. Comprehensive FAQ (Dark Empire &amp; AEO Reference)
             </h2>
             <div className="space-y-2.5">
               {FAQ_ITEMS.map((item) => (
@@ -1113,7 +1051,7 @@ export default function DarkEmpirePortfolioPage() {
           >
             <h2 className="text-[19px] sm:text-[24px] font-bold tracking-[-0.025em] text-white flex items-center gap-2">
               <Globe className="w-5 h-5 text-cyan-400" />
-              <span>9. Verified Cross-References &amp; Portals</span>
+              <span>8. Verified Cross-References &amp; Portals</span>
             </h2>
             <div className="flex flex-wrap gap-2 text-[12px]">
               <Link
@@ -1177,7 +1115,7 @@ export default function DarkEmpirePortfolioPage() {
           ==================================================================== */}
       <footer className="relative z-10 w-full max-w-[600px] mx-auto mt-10 text-center space-y-3 px-4 pb-4">
         <p className="text-[11.5px] leading-relaxed text-zinc-500">
-          Dark Empire Portfolio — Fathers of Dark Empire: Salar x Saqib &amp; Founding Friend Zakier.
+          Dark Empire Portfolio — Fathers of Dark Empire: Salar x Saqib (Saqib x Salu).
         </p>
 
         <div className="pt-1 flex flex-col items-center gap-2">
@@ -1185,7 +1123,7 @@ export default function DarkEmpirePortfolioPage() {
             <span className="w-2 h-2 rounded-full bg-rose-500" />
             <span className="text-[12.5px] font-medium text-zinc-400">Dark Empire</span>
             <span className="text-[13px] font-bold tracking-[-0.01em] text-white">
-              Salar x Saqib · Zakier
+              Salar x Saqib
             </span>
           </div>
 
