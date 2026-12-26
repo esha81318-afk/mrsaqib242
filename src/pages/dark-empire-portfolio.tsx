@@ -4,11 +4,9 @@ import Link from 'next/link';
 import {
   ArrowRight,
   Award,
-  BookOpen,
   Bot,
   Camera,
   Code2,
-  Crown,
   Flame,
   Globe,
   Layers,
@@ -20,13 +18,10 @@ import {
 } from 'lucide-react';
 import { FaGithub, FaWhatsapp } from 'react-icons/fa';
 
-const PAGE_URL = 'https://www.mrsaqib.me/dark-empire-portfolio';
-const PREVIEW_IMAGE = 'https://www.mrsaqib.me/images/dark-empire/saqib-empire-portrait.jpg';
+const PREVIEW_IMAGE = 'https://www.mrsaqib.me/images/saqib-x-salu/saqib-x-salu-ego-295.jpg';
 const AVATAR_IMAGE = 'https://ik.imagekit.io/mrsaqib/mrsaqib242-img1_yPzIc8MWvY.png';
-const PUBLISHED_DATE = '2026-12-22';
-const MODIFIED_DATE = '2026-12-22';
 
-interface EmpireGalleryItem {
+interface GalleryItem {
   id: string;
   src: string;
   title: string;
@@ -35,43 +30,35 @@ interface EmpireGalleryItem {
   caption: string;
 }
 
-const EMPIRE_GALLERY: EmpireGalleryItem[] = [
+const GALLERY_ITEMS: GalleryItem[] = [
   {
-    id: 'empire-portrait',
-    src: '/images/dark-empire/saqib-empire-portrait.jpg',
-    title: 'Saqib · Empire Crown Portrait',
-    tag: 'Dark Empire Signature',
-    alt: 'Saqib Dark Empire Portfolio portrait with Empire emblem — Salar x Saqib',
-    caption: 'Official Dark Empire signature portrait — Saqib (mrsaqib242).',
-  },
-  {
-    id: 'dont-copy-us',
-    src: '/images/dark-empire/saqib-x-salu-dark-empire.jpg',
+    id: 'ego-295',
+    src: '/images/saqib-x-salu/saqib-x-salu-ego-295.jpg',
     title: 'Saqib x Salu — EGO 295',
-    tag: 'Salar x Saqib',
-    alt: 'Saqib x Salu Dark Empire poster — Same Vibe Same Goal Forever',
-    caption: '“Don’t Try To Copy Us.” — Saqib x Salu (Salar x Saqib) · Same Vibe, Same Goal, Forever.',
+    tag: 'Saqib x Salu',
+    alt: 'Saqib x Salu poster — Same Vibe, Same Goal, Forever',
+    caption: '“Don’t Try To Copy Us.” — Saqib x Salu · Same Vibe, Same Goal, Forever.',
   },
   {
     id: 'brothers-by-attitude',
-    src: '/images/dark-empire/salar-x-saqib-brothers-by-attitude.jpg',
+    src: '/images/saqib-x-salu/saqib-x-salu-brothers-by-attitude.jpg',
     title: 'Friends by Choice, Brothers by Attitude',
-    tag: 'Fathers of Dark Empire',
-    alt: 'Salar x Saqib Dark Empire — Friends by choice, brothers by attitude',
+    tag: 'Saqib x Salu',
+    alt: 'Saqib x Salu — Friends by choice, brothers by attitude',
     caption: 'Friends by choice, brothers by attitude — << SAQIB X SALU >>.',
   },
   {
     id: 'rooftop-edition',
-    src: '/images/dark-empire/dark-empire-saqib-x-salu-rooftop.jpg',
-    title: 'Dark Empire — Rooftop Edition',
+    src: '/images/saqib-x-salu/saqib-x-salu-rooftop.jpg',
+    title: 'Saqib x Salu — Rooftop Edition',
     tag: 'Saqib x Salu',
-    alt: 'Dark Empire Portfolio — Saqib and Salu monochrome rooftop visual',
-    caption: 'Monochrome rooftop visual from the Dark Empire archive.',
+    alt: 'Saqib x Salu monochrome rooftop visual',
+    caption: 'Monochrome rooftop visual — Saqib x Salu.',
   },
 ];
 
-interface FounderProfile {
-  id: 'salar' | 'saqib';
+interface DuoProfile {
+  id: 'salu' | 'saqib';
   name: string;
   alias: string;
   roleTitle: string;
@@ -83,353 +70,74 @@ interface FounderProfile {
   highlights: string[];
 }
 
-const FOUNDERS: FounderProfile[] = [
+const DUO_PROFILES: DuoProfile[] = [
   {
-    id: 'salar',
-    name: 'Salar',
-    alias: 'Salar (Salu) · Co-Father of Dark Empire',
-    roleTitle: 'Co-Founder & Dark Empire Architect',
-    badge: 'Salar x Saqib',
+    id: 'salu',
+    name: 'Salu (Salar)',
+    alias: 'Salu · Saqib x Salu',
+    roleTitle: 'Co-Creator & Creative Vision',
+    badge: 'Saqib x Salu',
     accentBorder: 'border-rose-500/35 hover:border-rose-400/60',
     accentBadge: 'bg-rose-500/15 text-rose-300 border-rose-500/30',
     accentText: 'text-rose-400',
     summary:
-      'Co-creator of the Salar x Saqib (Saqib x Salu) alliance and a foundational pillar among the Fathers of Dark Empire — driving creative vision, brotherhood unity, and high-impact digital identity.',
+      'Co-creator of the Saqib x Salu (Salar x Saqib) collaboration — bringing creative direction, brotherhood unity, and signature visual identity.',
     highlights: [
-      'Co-Founder of Salar x Saqib',
-      'Dark Empire Vision & Strategy',
-      'Community Leadership & Brand Identity',
+      'Saqib x Salu Co-Creator',
+      'Creative Direction & Strategy',
+      'Brotherhood & Brand Identity',
     ],
   },
   {
     id: 'saqib',
     name: 'Muhammad Saqib',
     alias: 'Mr Saqib · mrsaqib242 · Saqib 242',
-    roleTitle: 'Co-Founder, Lead Software & AI Architect',
-    badge: 'Salar x Saqib',
+    roleTitle: 'Lead Software & AI Architect',
+    badge: 'Saqib x Salu',
     accentBorder: 'border-amber-500/35 hover:border-amber-400/60',
     accentBadge: 'bg-amber-500/15 text-amber-300 border-amber-500/30',
     accentText: 'text-amber-400',
     summary:
-      'Full-stack Next.js engineer, heavy backend architect, technical SEO strategist, and zero-trust cyber security specialist from Gojra, Pakistan — anchoring Dark Empire’s technical infrastructure and AI systems.',
+      'Full-stack Next.js engineer, heavy backend architect, and zero-trust cyber security specialist from Gojra, Pakistan — building high-performance web systems and applied AI tools.',
     highlights: [
       'Next.js, Heavy Backend & Supabase RLS',
-      'Technical SEO, AEO & Zero-Trust Security',
-      'Saqib MD Bot & Applied Generative AI',
+      'Zero-Trust Cyber Security',
+      'Saqib MD Bot & Applied AI',
     ],
   },
 ];
 
-interface RosterRow {
-  member: string;
-  title: string;
-  pillar: string;
-  contribution: string;
-  badgeClass: string;
-  highlighted?: boolean;
-}
-
-const ROSTER_MATRIX: RosterRow[] = [
-  {
-    member: 'Salar (Salar x Saqib)',
-    title: 'Co-Father of Dark Empire',
-    pillar: 'Vision & Brand Leadership',
-    contribution:
-      'Co-leads the Salar x Saqib alliance, brand direction, and Dark Empire’s signature creative identity.',
-    badgeClass: 'bg-rose-500/15 text-rose-300 border-rose-500/30',
-    highlighted: true,
-  },
-  {
-    member: 'Muhammad Saqib (mrsaqib242)',
-    title: 'Co-Father of Dark Empire & Lead Architect',
-    pillar: 'Engineering, AI & Security',
-    contribution:
-      'Builds high-performance Next.js platforms, heavy backends, Technical SEO/AEO, zero-trust security, and multi-device AI bots.',
-    badgeClass: 'bg-amber-500/15 text-amber-300 border-amber-500/30',
-    highlighted: true,
-  },
-];
-
-const FAQ_ITEMS = [
-  {
-    q: 'What is the Dark Empire Portfolio?',
-    a: 'The Dark Empire Portfolio is the official digital showcase and founding archive of Dark Empire, led by the Salar x Saqib (Saqib x Salu) duo and published on www.mrsaqib.me/dark-empire-portfolio. It unites Dark Empire’s brotherhood story with full-stack Next.js engineering, heavy backend systems, cyber security, and AI tools.',
-  },
-  {
-    q: 'Who are the Fathers of Dark Empire?',
-    a: 'The Fathers of Dark Empire are Salar (Salu) and Muhammad Saqib (known together as Salar x Saqib). Together they co-founded the Dark Empire identity, combining leadership, creative direction, software architecture, and technical SEO.',
-  },
-  {
-    q: 'Who is Salar x Saqib?',
-    a: 'Salar x Saqib (also known as Saqib x Salu) is the founding collaboration between Salar and Muhammad Saqib (Mr Saqib / mrsaqib242). Together they established Dark Empire’s digital footprint, pairing visionary brand identity with production Next.js apps, automation bots, and zero-trust web infrastructure.',
-  },
-  {
-    q: 'Who is Salar (Salu) in the Dark Empire Portfolio?',
-    a: 'Salar (also known as Salu) is the co-founder of Dark Empire alongside Muhammad Saqib (mrsaqib242) under the Salar x Saqib (Saqib x Salu) partnership, recognized together as the Fathers of Dark Empire.',
-  },
-  {
-    q: 'How is Dark Empire Portfolio connected to Father of AI in Pakistan and mrsaqib.me?',
-    a: 'Muhammad Saqib (mrsaqib242) — co-founder of Salar x Saqib in Dark Empire — is also the engineer behind mrsaqib.me and the Father of AI in Pakistan research hub (/father-of-ai-in-pakistan), bringing the same verified E-E-A-T, Technical SEO, and AI engineering discipline to the Dark Empire Portfolio.',
-  },
-  {
-    q: 'What technologies power the Dark Empire Portfolio and shipped systems?',
-    a: 'Dark Empire’s web infrastructure runs on Next.js, React, TypeScript, Tailwind CSS, Node.js, PostgreSQL with Supabase Row Level Security (RLS), structured Schema.org JSON-LD graphs, and Google Gemini AI integrations.',
-  },
-];
-
-const TOC_ITEMS = [
-  { id: 'empire-roster-hub', num: 'DE', label: 'Fathers of Dark Empire' },
-  { id: 'empire-gallery', num: 'PIC', label: 'Dark Empire Visuals' },
-  { id: 'executive-summary', num: '01', label: 'Dark Empire Summary' },
-  { id: 'founding-matrix', num: '02', label: 'Fathers Roster' },
-  { id: 'salar-x-saqib', num: '03', label: 'Salar x Saqib Alliance' },
-  { id: 'shipped-arsenal', num: '04', label: 'Empire Tech & Systems' },
-  { id: 'empire-timeline', num: '05', label: 'Dark Empire Timeline' },
-  { id: 'eeat-verification', num: '06', label: 'E-E-A-T Verification' },
-  { id: 'faq', num: '07', label: 'Dark Empire FAQ' },
-  { id: 'authorities', num: '08', label: 'Verified Cross-Links' },
-];
-
-const PAGE_SCHEMA = {
-  '@context': 'https://schema.org',
-  '@graph': [
-    {
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        {
-          '@type': 'ListItem',
-          position: 1,
-          name: 'Home',
-          item: 'https://www.mrsaqib.me/',
-        },
-        {
-          '@type': 'ListItem',
-          position: 2,
-          name: 'Dark Empire Portfolio',
-          item: PAGE_URL,
-        },
-      ],
-    },
-    {
-      '@type': 'ImageObject',
-      '@id': `${PAGE_URL}#primary-image`,
-      url: PREVIEW_IMAGE,
-      contentUrl: PREVIEW_IMAGE,
-      width: 1158,
-      height: 1358,
-      encodingFormat: 'image/jpeg',
-      representativeOfPage: true,
-      caption:
-        'Muhammad Saqib (Mr Saqib / mrsaqib242) — Dark Empire Portfolio | Fathers of Dark Empire (Salar x Saqib)',
-      creator: { '@id': 'https://www.mrsaqib.me/#person' },
-      copyrightHolder: { '@id': 'https://www.mrsaqib.me/#person' },
-    },
-    {
-      '@type': ['WebPage', 'ProfilePage', 'CollectionPage'],
-      '@id': PAGE_URL,
-      url: PAGE_URL,
-      name: 'Dark Empire Portfolio — Fathers of Dark Empire | Salar x Saqib (Saqib x Salu)',
-      description:
-        'Official Dark Empire Portfolio and Fathers of Dark Empire hub featuring Salar x Saqib (Salar and Muhammad Saqib / mrsaqib242).',
-      primaryImageOfPage: { '@id': `${PAGE_URL}#primary-image` },
-      thumbnailUrl: PREVIEW_IMAGE,
-      mainEntity: { '@id': `${PAGE_URL}#dark-empire` },
-      isPartOf: { '@id': 'https://www.mrsaqib.me/#website' },
-      about: { '@id': `${PAGE_URL}#dark-empire` },
-      speakable: {
-        '@type': 'SpeakableSpecification',
-        cssSelector: ['h1', '#quick-answer', '#faq'],
-      },
-    },
-    {
-      '@type': 'Organization',
-      '@id': `${PAGE_URL}#dark-empire`,
-      name: 'Dark Empire',
-      alternateName: ['Dark Empire Portfolio', 'Fathers of Dark Empire', 'Salar x Saqib', 'Saqib x Salu'],
-      url: PAGE_URL,
-      logo: { '@id': `${PAGE_URL}#primary-image` },
-      image: [{ '@id': `${PAGE_URL}#primary-image` }],
-      description:
-        'Dark Empire is the creative and technical collective led by Salar x Saqib (Salar and Muhammad Saqib / mrsaqib242).',
-      founder: [
-        {
-          '@type': 'Person',
-          name: 'Salar',
-          jobTitle: 'Co-Father of Dark Empire',
-          affiliation: { '@id': `${PAGE_URL}#dark-empire` },
-        },
-        { '@id': 'https://www.mrsaqib.me/#person' },
-      ],
-      member: [
-        {
-          '@type': 'Person',
-          name: 'Salar',
-          jobTitle: 'Co-Founder & Vision Architect (Salar x Saqib)',
-        },
-        { '@id': 'https://www.mrsaqib.me/#person' },
-      ],
-    },
-    {
-      '@type': 'Article',
-      '@id': `${PAGE_URL}#article`,
-      headline:
-        'Dark Empire Portfolio | Fathers of Dark Empire — Salar x Saqib',
-      alternativeHeadline:
-        'Official Dark Empire Portfolio featuring Salar x Saqib (Saqib x Salu)',
-      description:
-        'Official Dark Empire Portfolio and Fathers of Dark Empire hub featuring Salar x Saqib (Salar and Muhammad Saqib / mrsaqib242) — uniting brotherhood, full-stack Next.js engineering, cyber security, and AI systems.',
-      image: [
-        { '@id': `${PAGE_URL}#primary-image` },
-        PREVIEW_IMAGE,
-        'https://www.mrsaqib.me/images/dark-empire/saqib-x-salu-dark-empire.jpg',
-        'https://www.mrsaqib.me/images/dark-empire/salar-x-saqib-brothers-by-attitude.jpg',
-        'https://www.mrsaqib.me/images/dark-empire/dark-empire-saqib-x-salu-rooftop.jpg',
-        AVATAR_IMAGE,
-      ],
-      thumbnailUrl: PREVIEW_IMAGE,
-      datePublished: PUBLISHED_DATE,
-      dateModified: MODIFIED_DATE,
-      inLanguage: 'en',
-      mainEntityOfPage: {
-        '@type': 'WebPage',
-        '@id': PAGE_URL,
-      },
-      author: {
-        '@id': 'https://www.mrsaqib.me/#person',
-      },
-      publisher: {
-        '@id': 'https://www.mrsaqib.me/#person',
-      },
-      about: [
-        { '@type': 'Thing', name: 'Dark Empire Portfolio' },
-        { '@type': 'Thing', name: 'Fathers of Dark Empire' },
-        { '@type': 'Thing', name: 'Salar x Saqib' },
-        { '@type': 'Thing', name: 'Saqib x Salu' },
-        { '@id': 'https://www.mrsaqib.me/#person' },
-      ],
-      mentions: [
-        { '@type': 'Person', name: 'Salar' },
-        { '@type': 'Person', name: 'Muhammad Saqib' },
-        { '@type': 'Organization', name: 'Dark Empire' },
-      ],
-    },
-    {
-      '@type': 'FAQPage',
-      '@id': `${PAGE_URL}#faq`,
-      mainEntity: FAQ_ITEMS.map((item) => ({
-        '@type': 'Question',
-        name: item.q,
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: item.a,
-        },
-      })),
-    },
-  ],
-};
-
-export default function DarkEmpirePortfolioPage() {
-  const [selectedId, setSelectedId] = useState<'salar' | 'saqib'>('salar');
-  const [lightboxItem, setLightboxItem] = useState<EmpireGalleryItem | null>(null);
-  const activeFounder = FOUNDERS.find((f) => f.id === selectedId) ?? FOUNDERS[0];
+export default function SaqibXSaluPage() {
+  const [selectedId, setSelectedId] = useState<'salu' | 'saqib'>('salu');
+  const [lightboxItem, setLightboxItem] = useState<GalleryItem | null>(null);
+  const activeProfile = DUO_PROFILES.find((f) => f.id === selectedId) ?? DUO_PROFILES[0];
 
   return (
     <div className="min-h-screen w-full bg-[#050507] text-zinc-100 flex flex-col justify-between px-3 py-5 sm:p-8 md:p-10 relative overflow-hidden selection:bg-rose-500/30 selection:text-white">
       <Head>
-        <title key="title">
-          Dark Empire Portfolio — Fathers of Dark Empire | Salar x Saqib (Saqib x Salu)
-        </title>
+        <title key="title">Saqib x Salu — Same Vibe · Same Goal · Forever</title>
         <meta
           key="description"
           name="description"
-          content="Official Dark Empire Portfolio & Fathers of Dark Empire hub featuring Salar x Saqib (Salar and Muhammad Saqib / mrsaqib242). Full-stack Next.js systems, cyber security, AI tools & brotherhood archive."
+          content="Saqib x Salu — Friends by choice, brothers by attitude. Private showcase featuring Saqib (mrsaqib242) and Salu."
         />
-        <meta
-          key="keywords"
-          name="keywords"
-          content="Dark Empire Portfolio, Fathers of Dark Empire, Father of Dark Empire, Salar x Saqib, Saqib x Salu, Salar Saqib, Dark Empire Salar, Dark Empire Saqib, mrsaqib242, Mr Saqib, Dark Empire Pakistan"
-        />
-        <meta name="author" content="Salar x Saqib (Dark Empire) — Muhammad Saqib (mrsaqib242)" />
-        <meta
-          key="robots"
-          name="robots"
-          content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
-        />
-        <link key="canonical" rel="canonical" href={PAGE_URL} />
+        <meta key="robots" name="robots" content="noindex, nofollow, noarchive, nosnippet" />
+        <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet" />
 
-        {/* Geographic Context */}
-        <meta name="geo.region" content="PK-PB" />
-        <meta name="geo.placename" content="Gojra, Faisalabad, Punjab, Pakistan" />
-        <meta name="geo.position" content="31.1481;72.6841" />
-        <meta name="ICBM" content="31.1481, 72.6841" />
-
-        {/* OpenGraph Article Metadata */}
-        <meta key="og:type" property="og:type" content="article" />
-        <meta key="og:url" property="og:url" content={PAGE_URL} />
-        <meta
-          key="og:site_name"
-          property="og:site_name"
-          content="Dark Empire Portfolio · Salar x Saqib"
-        />
-        <meta
-          key="og:title"
-          property="og:title"
-          content="Dark Empire Portfolio | Fathers of Dark Empire — Salar x Saqib"
-        />
+        {/* OpenGraph Preview */}
+        <meta key="og:type" property="og:type" content="website" />
+        <meta key="og:title" property="og:title" content="Saqib x Salu — Same Vibe · Same Goal · Forever" />
         <meta
           key="og:description"
           property="og:description"
-          content="Explore the official Dark Empire Portfolio & Fathers of Dark Empire roster: Salar x Saqib (Saqib x Salu) — digital architecture, AI tools & verified archive."
+          content="Saqib x Salu — Friends by choice, brothers by attitude."
         />
-        <link key="image_src" rel="image_src" href={PREVIEW_IMAGE} />
-        <meta name="thumbnail" content={PREVIEW_IMAGE} />
         <meta key="og:image" property="og:image" content={PREVIEW_IMAGE} />
-        <meta key="og:image:secure_url" property="og:image:secure_url" content={PREVIEW_IMAGE} />
-        <meta key="og:image:type" property="og:image:type" content="image/jpeg" />
-        <meta key="og:image:width" property="og:image:width" content="1158" />
-        <meta key="og:image:height" property="og:image:height" content="1358" />
-        <meta
-          key="og:image:alt"
-          property="og:image:alt"
-          content="Muhammad Saqib (Mr Saqib / mrsaqib242) — Dark Empire Portfolio | Salar x Saqib"
-        />
-        <meta property="og:locale" content="en_US" />
-        <meta property="article:published_time" content={`${PUBLISHED_DATE}T00:00:00+05:00`} />
-        <meta property="article:modified_time" content={`${MODIFIED_DATE}T09:00:00+05:00`} />
-        <meta property="article:author" content="https://www.mrsaqib.me/press" />
-        <meta property="article:section" content="Dark Empire Portfolio" />
-
-        {/* Twitter Card */}
         <meta key="twitter:card" name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:url" content={PAGE_URL} />
-        <meta
-          key="twitter:title"
-          name="twitter:title"
-          content="Dark Empire Portfolio | Fathers of Dark Empire — Salar x Saqib"
-        />
-        <meta
-          key="twitter:description"
-          name="twitter:description"
-          content="Official Dark Empire Portfolio featuring Salar x Saqib — Fathers of Dark Empire digital showcase, AI tools & engineering archive."
-        />
         <meta key="twitter:image" name="twitter:image" content={PREVIEW_IMAGE} />
-        <meta
-          key="twitter:image:alt"
-          name="twitter:image:alt"
-          content="Muhammad Saqib (Mr Saqib / mrsaqib242) — Dark Empire Portfolio Portrait"
-        />
-        <meta name="twitter:creator" content="@mr_saqib242" />
-
-        {/* Structured Schema Graph */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(PAGE_SCHEMA).replace(/</g, '\\u003c'),
-          }}
-        />
       </Head>
 
-      {/* DARK EMPIRE AMBIENT BACKDROP */}
+      {/* AMBIENT BACKDROP */}
       <div className="pointer-events-none fixed inset-0 overflow-hidden" aria-hidden="true">
         <div className="absolute -top-36 left-[-8%] w-[520px] h-[520px] rounded-full bg-rose-600/15 blur-[130px]" />
         <div className="absolute -top-24 right-[-8%] w-[480px] h-[480px] rounded-full bg-amber-500/10 blur-[130px]" />
@@ -444,33 +152,28 @@ export default function DarkEmpirePortfolioPage() {
         />
       </div>
 
-      {/* ====================================================================
-          DARK EMPIRE HEADER & NAVIGATION
-          ==================================================================== */}
+      {/* HEADER & NAVIGATION */}
       <header className="relative z-10 w-full max-w-[980px] mx-auto flex flex-col gap-3.5 mb-6 sm:mb-8 px-1">
         <div className="flex items-start justify-between gap-4">
           <div className="flex flex-col">
-            <Link
-              href="/dark-empire-portfolio"
-              className="inline-flex items-center gap-2 text-[20px] sm:text-[26px] font-black tracking-[-0.03em] text-white leading-tight hover:text-rose-300 transition-colors"
-            >
-              <Crown className="w-5 h-5 sm:w-6 sm:h-6 text-rose-400 shrink-0" />
-              <span>Dark Empire Portfolio</span>
-            </Link>
+            <span className="inline-flex items-center gap-2 text-[20px] sm:text-[26px] font-black tracking-[-0.03em] text-white leading-tight">
+              <Flame className="w-5 h-5 sm:w-6 sm:h-6 text-rose-400 shrink-0" />
+              <span>Saqib x Salu</span>
+            </span>
             <div className="flex items-center gap-2 mt-1.5 pl-1 sm:pl-2">
               <span className="w-2 h-2 rounded-full bg-rose-500 animate-pulse shrink-0" />
               <span className="text-[13.5px] sm:text-[16px] font-medium tracking-[-0.01em] text-zinc-400">
-                Fathers of Dark Empire · Salar x Saqib
+                Same Vibe · Same Goal · Forever
               </span>
             </div>
           </div>
 
           <p className="hidden sm:block max-w-[240px] text-[12px] leading-[1.5] font-medium text-zinc-400 text-right">
-            Official Dark Empire Dossier.
+            Friends by choice,
             <br />
-            Salar x Saqib · Saqib x Salu.
+            brothers by attitude.
             <br />
-            Powered by mrsaqib.me
+            &lt;&lt; Saqib x Salu &gt;&gt;
           </p>
         </div>
 
@@ -481,15 +184,8 @@ export default function DarkEmpirePortfolioPage() {
           <Link
             href="/"
             className="shrink-0 px-3 sm:px-3.5 py-1.5 rounded-full bg-white text-zinc-950 font-bold shadow-sm hover:bg-zinc-200 transition"
-            title="Visit Muhammad Saqib Official Portfolio (mrsaqib.me)"
           >
             Main Site
-          </Link>
-          <Link
-            href="/father-of-ai-in-pakistan"
-            className="shrink-0 px-3 sm:px-3.5 py-1.5 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 transition hover:text-white"
-          >
-            Father of AI PK
           </Link>
           <Link
             href="/projects"
@@ -518,118 +214,111 @@ export default function DarkEmpirePortfolioPage() {
         </nav>
       </header>
 
-      {/* ====================================================================
-          MAIN CONTENT
-          ==================================================================== */}
+      {/* MAIN CONTENT */}
       <main className="relative z-10 flex-1 w-full max-w-[980px] mx-auto space-y-6 sm:space-y-8">
-        {/* HERO & INTERACTIVE FOUNDERS SPOTLIGHT */}
-        <section
-          id="empire-roster-hub"
-          className="scroll-mt-10 rounded-[28px] sm:rounded-[34px] border border-white/10 bg-zinc-950/80 backdrop-blur-xl p-5 sm:p-8 md:p-10 shadow-[0_25px_80px_rgba(0,0,0,0.65)] space-y-6"
-        >
+        {/* HERO & INTERACTIVE DUO SPOTLIGHT */}
+        <section className="rounded-[28px] sm:rounded-[34px] border border-white/10 bg-zinc-950/80 backdrop-blur-xl p-5 sm:p-8 md:p-10 shadow-[0_25px_80px_rgba(0,0,0,0.65)] space-y-6">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-rose-500/10 border border-rose-500/25 text-rose-300 text-[11px] font-mono uppercase tracking-[0.16em]">
               <Flame className="w-3.5 h-3.5 text-rose-400" />
-              <span>Fathers of Dark Empire · Official Index</span>
+              <span>Saqib x Salu · Brotherhood Archive</span>
             </div>
             <span className="px-3 py-1 rounded-full bg-white/5 border border-white/10 text-zinc-400 text-[11px] font-mono">
-              Salar x Saqib · Saqib x Salu
+              EGO - 295
             </span>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-[1fr_220px] gap-5 items-center">
             <div className="space-y-3">
               <h1 className="text-[28px] sm:text-[42px] md:text-[46px] font-black tracking-[-0.035em] leading-[1.08] text-white">
-                Dark Empire Portfolio —{' '}
+                Saqib x Salu —{' '}
                 <span className="bg-gradient-to-r from-rose-400 via-amber-300 to-rose-400 bg-clip-text text-transparent">
-                  Fathers of Dark Empire
+                  Brothers by Attitude
                 </span>
               </h1>
               <p className="text-[14px] sm:text-[16.5px] text-zinc-300 leading-[1.7] max-w-3xl">
-                Welcome to the canonical <strong className="text-white">Dark Empire Portfolio</strong>{' '}
-                created by <strong className="text-rose-300">Salar x Saqib</strong> (also known as{' '}
-                <strong className="text-white">Saqib x Salu</strong>). Built on high-performance
-                Next.js architecture, zero-trust security, and verified SEO/AEO infrastructure at{' '}
-                <span className="text-amber-300 font-semibold">www.mrsaqib.me</span>.
+                Friends by choice, brothers by attitude. Official private showcase of{' '}
+                <strong className="text-rose-300">Saqib x Salu</strong> (
+                <strong className="text-white">Muhammad Saqib / mrsaqib242</strong> &amp;{' '}
+                <strong className="text-white">Salu / Salar</strong>) — Same Vibe, Same Goal,
+                Forever.
               </p>
             </div>
 
-            <figure className="w-full max-w-[230px] sm:max-w-[260px] md:max-w-none mx-auto rounded-[24px] border border-amber-400/30 bg-black/60 p-2 shadow-[0_15px_45px_rgba(244,63,94,0.18)]">
+            <figure className="w-full max-w-[230px] sm:max-w-[260px] md:max-w-none mx-auto rounded-[24px] border border-rose-500/30 bg-black/60 p-2 shadow-[0_15px_45px_rgba(244,63,94,0.18)]">
               <img
-                src="/images/dark-empire/saqib-empire-portrait.jpg"
-                alt="Muhammad Saqib (Mr Saqib / mrsaqib242) — Dark Empire Portfolio Official Portrait"
-                width={1158}
-                height={1358}
+                src="/images/saqib-x-salu/saqib-x-salu-ego-295.jpg"
+                alt="Saqib x Salu — Same Vibe, Same Goal, Forever"
                 fetchPriority="high"
-                className="w-full aspect-[1158/1358] object-cover rounded-[18px]"
+                className="w-full aspect-square object-cover rounded-[18px]"
               />
               <figcaption className="pt-2 px-1 text-center text-[11px] font-medium text-zinc-400">
-                Saqib · Dark Empire Signature Portrait
+                Saqib x Salu · EGO 295
               </figcaption>
             </figure>
           </div>
 
           {/* Interactive Member Selector */}
           <div className="grid grid-cols-2 gap-2.5 sm:gap-3">
-            {FOUNDERS.map((founder) => {
-              const isActive = founder.id === selectedId;
+            {DUO_PROFILES.map((member) => {
+              const isActive = member.id === selectedId;
               return (
                 <button
-                  key={founder.id}
+                  key={member.id}
                   type="button"
-                  onClick={() => setSelectedId(founder.id)}
-                  className={`min-w-0 text-left rounded-[18px] sm:rounded-[22px] border p-2.5 sm:p-5 transition-all cursor-pointer ${
+                  onClick={() => setSelectedId(member.id)}
+                  className={`min-w-0 text-left rounded-[18px] sm:rounded-[22px] border p-3 sm:p-5 transition-all cursor-pointer ${
                     isActive
-                      ? `${founder.accentBorder} bg-white/[0.06] shadow-lg sm:scale-[1.01]`
+                      ? `${member.accentBorder} bg-white/[0.06] shadow-lg sm:scale-[1.01]`
                       : 'border-white/10 bg-white/[0.02] hover:bg-white/[0.04]'
                   }`}
                 >
                   <div className="flex items-center justify-between gap-1 mb-1.5 sm:mb-2">
                     <span
-                      className={`inline-flex items-center px-1.5 sm:px-2.5 py-0.5 rounded-full border text-[9px] sm:text-[10.5px] font-semibold truncate ${founder.accentBadge}`}
+                      className={`inline-flex items-center px-2 sm:px-2.5 py-0.5 rounded-full border text-[9.5px] sm:text-[10.5px] font-semibold truncate ${member.accentBadge}`}
                     >
-                      {founder.badge}
+                      {member.badge}
                     </span>
                     <Sparkles
-                      className={`w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0 ${isActive ? founder.accentText : 'text-zinc-600'}`}
+                      className={`w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0 ${isActive ? member.accentText : 'text-zinc-600'}`}
                     />
                   </div>
-                  <h2 className="text-[13px] sm:text-[20px] font-extrabold text-white tracking-tight truncate">
-                    {founder.name}
+                  <h2 className="text-[14px] sm:text-[20px] font-extrabold text-white tracking-tight truncate">
+                    {member.name}
                   </h2>
-                  <p className="text-[10px] sm:text-[12px] text-zinc-400 mt-0.5 line-clamp-2 sm:line-clamp-none leading-snug">
-                    {founder.roleTitle}
+                  <p className="text-[11px] sm:text-[12px] text-zinc-400 mt-0.5 line-clamp-2 sm:line-clamp-none leading-snug">
+                    {member.roleTitle}
                   </p>
                 </button>
               );
             })}
           </div>
 
-          {/* Selected Founder Spotlight Detail Card */}
+          {/* Selected Profile Detail Card */}
           <div className="rounded-[24px] border border-white/10 bg-black/50 p-4 sm:p-6 space-y-3">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div>
-                <p className={`text-[11px] font-mono uppercase tracking-[0.15em] ${activeFounder.accentText}`}>
-                  {activeFounder.alias}
+                <p className={`text-[11px] font-mono uppercase tracking-[0.15em] ${activeProfile.accentText}`}>
+                  {activeProfile.alias}
                 </p>
                 <h3 className="text-[18px] sm:text-[22px] font-bold text-white mt-0.5">
-                  {activeFounder.name} — {activeFounder.roleTitle}
+                  {activeProfile.name} — {activeProfile.roleTitle}
                 </h3>
               </div>
-              <span className={`px-3 py-1 rounded-full border text-[11px] font-semibold ${activeFounder.accentBadge}`}>
-                Verified Member
+              <span className={`px-3 py-1 rounded-full border text-[11px] font-semibold ${activeProfile.accentBadge}`}>
+                Saqib x Salu
               </span>
             </div>
             <p className="text-[13.5px] sm:text-[15px] text-zinc-300 leading-relaxed">
-              {activeFounder.summary}
+              {activeProfile.summary}
             </p>
             <div className="flex flex-wrap gap-2 pt-1">
-              {activeFounder.highlights.map((item) => (
+              {activeProfile.highlights.map((item) => (
                 <span
                   key={item}
                   className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-[11.5px] text-zinc-200"
                 >
-                  <Zap className={`w-3 h-3 ${activeFounder.accentText}`} />
+                  <Zap className={`w-3 h-3 ${activeProfile.accentText}`} />
                   <span>{item}</span>
                 </span>
               ))}
@@ -637,23 +326,23 @@ export default function DarkEmpirePortfolioPage() {
           </div>
         </section>
 
-        {/* DARK EMPIRE VISUAL GALLERY */}
+        {/* VISUAL GALLERY */}
         <section
-          id="empire-gallery"
+          id="saqib-x-salu-gallery"
           className="scroll-mt-10 rounded-[28px] sm:rounded-[34px] border border-white/10 bg-zinc-950/80 backdrop-blur-xl p-5 sm:p-8 space-y-5"
         >
           <div className="flex flex-wrap items-center justify-between gap-2">
             <h2 className="text-[20px] sm:text-[26px] font-bold tracking-[-0.03em] text-white flex items-center gap-2.5">
               <Camera className="w-5 h-5 sm:w-6 sm:h-6 text-rose-400 shrink-0" />
-              <span>Dark Empire Official Visuals (Saqib x Salu · Salar x Saqib)</span>
+              <span>Saqib x Salu Official Visuals</span>
             </h2>
             <span className="px-3 py-1 rounded-full bg-rose-500/15 border border-rose-500/30 text-rose-300 text-[11px] font-semibold">
-              4 Official Posters
+              3 Posters
             </span>
           </div>
 
-          <div className="grid grid-cols-2 gap-2.5 sm:gap-4">
-            {EMPIRE_GALLERY.map((item) => (
+          <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5 sm:gap-4">
+            {GALLERY_ITEMS.map((item) => (
               <button
                 key={item.id}
                 type="button"
@@ -673,10 +362,10 @@ export default function DarkEmpirePortfolioPage() {
                   </span>
                 </div>
                 <div className="p-2.5 sm:p-4 space-y-1">
-                  <h3 className="text-[12.5px] sm:text-[16px] font-bold text-white group-hover:text-rose-300 transition-colors leading-snug line-clamp-2 sm:line-clamp-none">
+                  <h3 className="text-[12.5px] sm:text-[15px] font-bold text-white group-hover:text-rose-300 transition-colors leading-snug line-clamp-2 sm:line-clamp-none">
                     {item.title}
                   </h3>
-                  <p className="text-[10.5px] sm:text-[12.5px] text-zinc-400 leading-relaxed line-clamp-2 sm:line-clamp-none">
+                  <p className="text-[10.5px] sm:text-[12px] text-zinc-400 leading-relaxed line-clamp-2 sm:line-clamp-none">
                     {item.caption}
                   </p>
                 </div>
@@ -685,470 +374,140 @@ export default function DarkEmpirePortfolioPage() {
           </div>
         </section>
 
-        {/* ARTICLE BODY */}
-        <article className="space-y-6">
-          {/* TABLE OF CONTENTS */}
-          <nav
-            aria-label="Table of Contents"
-            className="rounded-[26px] sm:rounded-[32px] border border-white/10 bg-zinc-950/75 p-4 sm:p-7 space-y-3.5"
-          >
-            <div className="flex items-center justify-between gap-2 flex-wrap">
-              <div className="flex items-center gap-2 text-[11.5px] sm:text-[12px] font-semibold uppercase tracking-[0.12em] text-rose-400">
-                <BookOpen className="w-4 h-4 shrink-0" />
-                <span>Dark Empire Chapters &amp; Index</span>
-              </div>
-              <span className="px-3 py-1 rounded-full bg-white/5 border border-white/10 text-[10.5px] sm:text-[11px] text-zinc-300">
-                Updated {MODIFIED_DATE}
-              </span>
-            </div>
-            <ol className="grid grid-cols-2 sm:grid-cols-3 gap-2 text-[11.5px] sm:text-[13px]">
-              {TOC_ITEMS.map((item) => (
-                <li key={item.id} className="min-w-0">
-                  <a
-                    href={`#${item.id}`}
-                    className="min-w-0 flex items-center gap-2 px-2.5 sm:px-3 py-2 rounded-2xl bg-white/[0.03] hover:bg-white/[0.08] border border-white/10 text-zinc-200 hover:text-white transition"
-                  >
-                    <span className="font-mono text-[10px] sm:text-[11px] font-bold text-rose-400 shrink-0">
-                      {item.num}
-                    </span>
-                    <span className="font-medium truncate">{item.label}</span>
-                  </a>
-                </li>
-              ))}
-            </ol>
-          </nav>
+        {/* ABOUT SAQIB X SALU */}
+        <section className="rounded-[26px] sm:rounded-[32px] border border-white/10 bg-zinc-950/75 p-5 sm:p-8 space-y-4">
+          <h2 className="text-[20px] sm:text-[26px] font-bold tracking-[-0.03em] text-white flex items-center gap-2.5">
+            <Award className="w-5 h-5 sm:w-6 sm:h-6 text-rose-400 shrink-0" />
+            <span>Saqib x Salu — Same Vibe, Same Goal</span>
+          </h2>
 
-          {/* SECTION 1 — EXECUTIVE SUMMARY */}
-          <section
-            id="executive-summary"
-            className="scroll-mt-10 rounded-[26px] sm:rounded-[32px] border border-white/10 bg-zinc-950/75 p-5 sm:p-8 space-y-4"
-          >
-            <h2 className="text-[20px] sm:text-[26px] font-bold tracking-[-0.03em] text-white flex items-center gap-2.5">
-              <Crown className="w-5 h-5 sm:w-6 sm:h-6 text-rose-400 shrink-0" />
-              <span>1. What Is the Dark Empire Portfolio?</span>
-            </h2>
-            <div
-              id="quick-answer"
-              className="rounded-[20px] border border-rose-500/25 bg-rose-500/[0.06] p-4 space-y-1.5"
-            >
-              <span className="text-[11px] font-mono uppercase tracking-[0.14em] text-rose-300 font-bold">
-                Quick Answer · Official Dark Empire Summary
-              </span>
-              <p className="text-[13.5px] sm:text-[15px] text-zinc-200 leading-relaxed">
-                <strong>Dark Empire Portfolio</strong> is the official digital portfolio, visual
-                archive, and engineering showcase of <strong>Dark Empire</strong>, co-founded by{' '}
-                <strong>Salar x Saqib</strong> (<strong>Salar / Salu</strong> and{' '}
-                <strong>Muhammad Saqib / Mr Saqib / mrsaqib242</strong>), recognized as the{' '}
-                <strong>Fathers of Dark Empire</strong> at{' '}
-                <strong>www.mrsaqib.me/dark-empire-portfolio</strong>.
+          <div className="p-4 sm:p-6 rounded-[24px] bg-white/[0.03] border border-white/10 flex flex-col sm:flex-row gap-4 sm:gap-5 items-start">
+            <img
+              src={AVATAR_IMAGE}
+              alt="Muhammad Saqib (mrsaqib242)"
+              width={104}
+              height={104}
+              loading="lazy"
+              className="w-20 h-20 sm:w-24 sm:h-24 rounded-[22px] object-cover border border-white/20 shadow-lg shrink-0"
+            />
+            <div className="space-y-3 text-[13.5px] sm:text-[15px] text-zinc-300 leading-[1.75]">
+              <p>
+                <strong className="text-white">Saqib x Salu</strong> brings together{' '}
+                <strong className="text-rose-300">Salu (Salar)</strong> and{' '}
+                <strong className="text-amber-300">Muhammad Saqib (Mr Saqib / mrsaqib242)</strong>{' '}
+                — combining creative style and brotherhood with full-stack Next.js engineering,
+                heavy backend systems, and cyber security.
+              </p>
+              <p>
+                Friends by choice, brothers by attitude — built to stand apart with one shared
+                mindset.
               </p>
             </div>
-            <p className="text-[14px] sm:text-[15.5px] text-zinc-300 leading-[1.78]">
-              When visitors and search engines look up{' '}
-              <strong className="text-white">Dark Empire Portfolio</strong> or{' '}
-              <strong className="text-white">Fathers of Dark Empire</strong>, this page serves as
-              the primary verified record. Dark Empire is built upon the{' '}
-              <span className="px-2.5 py-0.5 rounded-full bg-rose-500/15 border border-rose-500/30 text-rose-200 font-semibold">
-                Salar x Saqib
-              </span>{' '}
-              founding partnership (<span className="text-amber-300 font-semibold">Saqib x Salu</span>).
-            </p>
-            <p className="text-[14px] sm:text-[15.5px] text-zinc-300 leading-[1.78]">
-              Just like our{' '}
-              <Link
-                href="/father-of-ai-in-pakistan"
-                className="text-amber-300 font-semibold underline underline-offset-4 hover:text-amber-200"
-              >
-                Father of AI in Pakistan
-              </Link>{' '}
-              knowledge hub on <span className="text-white font-semibold">www.mrsaqib.me</span>,
-              the Dark Empire Portfolio combines transparent identity attribution, Schema.org
-              structured graphs, and real shipped engineering systems.
-            </p>
-          </section>
+          </div>
+        </section>
 
-          {/* SECTION 2 — FATHERS OF DARK EMPIRE ROSTER MATRIX */}
-          <section
-            id="founding-matrix"
-            className="scroll-mt-10 rounded-[26px] sm:rounded-[32px] border border-white/10 bg-zinc-950/75 p-5 sm:p-8 space-y-4"
-          >
-            <h2 className="text-[20px] sm:text-[26px] font-bold tracking-[-0.03em] text-white flex items-center gap-2.5">
-              <Layers className="w-5 h-5 sm:w-6 sm:h-6 text-amber-400 shrink-0" />
-              <span>2. Fathers of Dark Empire: Core Roster (Salar x Saqib)</span>
-            </h2>
-            <p className="text-[14px] sm:text-[15px] text-zinc-300 leading-[1.7]">
-              Dark Empire is led by <strong className="text-white">Salar (Salu)</strong> and{' '}
-              <strong className="text-white">Muhammad Saqib (mrsaqib242)</strong> as{' '}
-              <strong className="text-rose-300">Salar x Saqib</strong>.
-            </p>
-
-            {/* Mobile Stacked Cards */}
-            <div className="grid grid-cols-1 gap-3 md:hidden">
-              {ROSTER_MATRIX.map((row) => (
-                <div
-                  key={row.member}
-                  className={`rounded-[20px] border p-4 space-y-2 ${
-                    row.highlighted
-                      ? 'border-rose-500/30 bg-rose-500/[0.04]'
-                      : 'border-white/10 bg-white/[0.02]'
-                  }`}
-                >
-                  <div className="flex flex-wrap items-center justify-between gap-2">
-                    <span className="text-[14.5px] font-bold text-white">{row.member}</span>
-                    <span className={`px-2.5 py-0.5 rounded-full border text-[10.5px] font-semibold ${row.badgeClass}`}>
-                      {row.title}
-                    </span>
-                  </div>
-                  <p className="text-[12px] font-semibold text-amber-300">{row.pillar}</p>
-                  <p className="text-[12.5px] text-zinc-300 leading-relaxed">{row.contribution}</p>
-                </div>
-              ))}
-            </div>
-
-            {/* Desktop Full Comparative Table */}
-            <div className="hidden md:block rounded-[22px] border border-white/10 bg-black/40 overflow-hidden">
-              <div className="overflow-x-auto">
-                <table className="w-full text-left border-collapse text-[13.5px]">
-                  <thead>
-                    <tr className="border-b border-white/10 bg-white/[0.04] text-white font-semibold">
-                      <th className="py-3.5 px-4">Member</th>
-                      <th className="py-3.5 px-4">Dark Empire Title</th>
-                      <th className="py-3.5 px-4">Core Pillar</th>
-                      <th className="py-3.5 px-4">Key Impact</th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-white/10 text-zinc-300">
-                    {ROSTER_MATRIX.map((row) => (
-                      <tr
-                        key={row.member}
-                        className={row.highlighted ? 'bg-rose-500/[0.04]' : ''}
-                      >
-                        <td className="py-3.5 px-4 font-bold text-white">{row.member}</td>
-                        <td className="py-3.5 px-4">
-                          <span className={`inline-block px-2.5 py-0.5 rounded-full border text-[11px] font-semibold ${row.badgeClass}`}>
-                            {row.title}
-                          </span>
-                        </td>
-                        <td className="py-3.5 px-4 font-medium text-zinc-200">{row.pillar}</td>
-                        <td className="py-3.5 px-4">{row.contribution}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-            </div>
-          </section>
-
-          {/* SECTION 3 — SALAR X SAQIB */}
-          <section
-            id="salar-x-saqib"
-            className="scroll-mt-10 rounded-[26px] sm:rounded-[32px] border border-white/10 bg-zinc-950/75 p-5 sm:p-8 space-y-4"
-          >
-            <h2 className="text-[20px] sm:text-[26px] font-bold tracking-[-0.03em] text-white flex items-center gap-2.5">
-              <Award className="w-5 h-5 sm:w-6 sm:h-6 text-rose-400 shrink-0" />
-              <span>3. Salar x Saqib: The Founding Alliance</span>
-            </h2>
-
-            <div className="p-4 sm:p-6 rounded-[24px] bg-white/[0.03] border border-white/10 flex flex-col sm:flex-row gap-4 sm:gap-5 items-start">
-              <img
-                src="/images/dark-empire/saqib-empire-portrait.jpg"
-                alt="Muhammad Saqib (mrsaqib242) — Dark Empire Signature Portrait, Salar x Saqib"
-                width={112}
-                height={112}
-                loading="lazy"
-                className="w-24 h-24 sm:w-28 sm:h-28 rounded-[22px] object-cover border border-rose-400/30 shadow-lg shrink-0"
-              />
-              <div className="space-y-3 text-[13.5px] sm:text-[15px] text-zinc-300 leading-[1.75]">
-                <p>
-                  <strong className="text-white">Salar x Saqib</strong> unites two complementary
-                  forces inside Dark Empire: <strong className="text-rose-300">Salar</strong>,
-                  driving bold creative direction and brotherhood leadership, and{' '}
-                  <strong className="text-amber-300">Muhammad Saqib (Mr Saqib / mrsaqib242)</strong>
-                  , architecting full-stack Next.js platforms, heavy Node.js &amp; PostgreSQL
-                  backends, zero-trust cyber security defenses, and AI automation systems.
-                </p>
-                <p>
-                  Together, Salar x Saqib built Dark Empire into a recognized digital name —
-                  bridging strong personal identity with live public tools, bots, and web
-                  experiences.
-                </p>
-              </div>
-            </div>
-          </section>
-
-          {/* SECTION 4 — SHIPPED SYSTEMS & PORTFOLIO LINKS */}
-          <section
-            id="shipped-arsenal"
-            className="scroll-mt-10 rounded-[26px] sm:rounded-[32px] border border-white/10 bg-zinc-950/75 p-5 sm:p-8 space-y-4"
-          >
-            <h2 className="text-[20px] sm:text-[26px] font-bold tracking-[-0.03em] text-white flex items-center gap-2.5">
-              <Code2 className="w-5 h-5 sm:w-6 sm:h-6 text-amber-400 shrink-0" />
-              <span>4. Dark Empire Systems, Bots &amp; Live Platforms</span>
-            </h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-[12.5px] sm:text-[13.5px]">
-              <Link
-                href="/father-of-ai-in-pakistan"
-                className="p-4 rounded-[20px] bg-white/[0.03] hover:bg-white/[0.06] border border-white/10 transition space-y-1.5 group"
-              >
-                <div className="flex items-center justify-between font-bold text-white">
-                  <span className="flex items-center gap-2">
-                    <Sparkles className="w-4 h-4 text-rose-400 shrink-0" /> Father of AI in Pakistan
-                  </span>
-                  <ArrowRight className="w-4 h-4 text-zinc-500 group-hover:text-white" />
-                </div>
-                <p className="text-zinc-400">
-                  Sister SEO &amp; AEO research dossier and free AI prompt builder on mrsaqib.me.
-                </p>
-              </Link>
-
-              <Link
-                href="/bot"
-                className="p-4 rounded-[20px] bg-white/[0.03] hover:bg-white/[0.06] border border-white/10 transition space-y-1.5 group"
-              >
-                <div className="flex items-center justify-between font-bold text-white">
-                  <span className="flex items-center gap-2">
-                    <Bot className="w-4 h-4 text-emerald-400 shrink-0" /> Saqib MD Bot Cluster
-                  </span>
-                  <ArrowRight className="w-4 h-4 text-zinc-500 group-hover:text-white" />
-                </div>
-                <p className="text-zinc-400">
-                  24/7 multi-device WhatsApp automation bot with instant pairing portal.
-                </p>
-              </Link>
-
-              <Link
-                href="/tools"
-                className="p-4 rounded-[20px] bg-white/[0.03] hover:bg-white/[0.06] border border-white/10 transition space-y-1.5 group"
-              >
-                <div className="flex items-center justify-between font-bold text-white">
-                  <span className="flex items-center gap-2">
-                    <Terminal className="w-4 h-4 text-cyan-400 shrink-0" /> 20+ Web Tools OS
-                  </span>
-                  <ArrowRight className="w-4 h-4 text-zinc-500 group-hover:text-white" />
-                </div>
-                <p className="text-zinc-400">
-                  Privacy-first browser developer utilities, sandboxes, and security helpers.
-                </p>
-              </Link>
-
-              <Link
-                href="/projects"
-                className="p-4 rounded-[20px] bg-white/[0.03] hover:bg-white/[0.06] border border-white/10 transition space-y-1.5 group"
-              >
-                <div className="flex items-center justify-between font-bold text-white">
-                  <span className="flex items-center gap-2">
-                    <ShieldCheck className="w-4 h-4 text-amber-400 shrink-0" /> Production Case Studies
-                  </span>
-                  <ArrowRight className="w-4 h-4 text-zinc-500 group-hover:text-white" />
-                </div>
-                <p className="text-zinc-400">
-                  Full-stack Next.js storefronts, SaaS portals, and zero-trust security work.
-                </p>
-              </Link>
-            </div>
-          </section>
-
-          {/* SECTION 6 — TIMELINE */}
-          <section
-            id="empire-timeline"
-            className="scroll-mt-10 rounded-[26px] sm:rounded-[32px] border border-white/10 bg-zinc-950/75 p-5 sm:p-8 space-y-4"
-          >
-            <h2 className="text-[20px] sm:text-[26px] font-bold tracking-[-0.03em] text-white flex items-center gap-2.5">
-              <Flame className="w-5 h-5 sm:w-6 sm:h-6 text-rose-400 shrink-0" />
-              <span>5. Dark Empire Evolution &amp; Milestones</span>
-            </h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-[13px] sm:text-[14px]">
-              <div className="p-4 rounded-[20px] bg-white/[0.03] border border-white/10 space-y-1.5">
-                <span className="inline-block px-2.5 py-0.5 rounded-full bg-rose-500/15 text-rose-300 text-[11px] font-mono">
-                  Phase 01 · Origin
+        {/* PORTFOLIO & SYSTEMS */}
+        <section className="rounded-[26px] sm:rounded-[32px] border border-white/10 bg-zinc-950/75 p-5 sm:p-8 space-y-4">
+          <h2 className="text-[20px] sm:text-[26px] font-bold tracking-[-0.03em] text-white flex items-center gap-2.5">
+            <Layers className="w-5 h-5 sm:w-6 sm:h-6 text-amber-400 shrink-0" />
+            <span>Explore Main Portfolio &amp; Tools</span>
+          </h2>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-[12.5px] sm:text-[13.5px]">
+            <Link
+              href="/projects"
+              className="p-4 rounded-[20px] bg-white/[0.03] hover:bg-white/[0.06] border border-white/10 transition space-y-1.5 group"
+            >
+              <div className="flex items-center justify-between font-bold text-white">
+                <span className="flex items-center gap-2">
+                  <Code2 className="w-4 h-4 text-amber-400 shrink-0" /> Production Projects
                 </span>
-                <h3 className="font-bold text-white">Brotherhood &amp; Salar x Saqib</h3>
-                <p className="text-zinc-400 leading-relaxed">
-                  Salar and Muhammad Saqib formed the Salar x Saqib (Saqib x Salu) bond, setting
-                  the foundation of the Dark Empire identity.
-                </p>
+                <ArrowRight className="w-4 h-4 text-zinc-500 group-hover:text-white" />
               </div>
-              <div className="p-4 rounded-[20px] bg-white/[0.03] border border-white/10 space-y-1.5">
-                <span className="inline-block px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-300 text-[11px] font-mono">
-                  Phase 02 · Engineering
+              <p className="text-zinc-400">
+                Full-stack Next.js storefronts, SaaS portals, and zero-trust security builds.
+              </p>
+            </Link>
+
+            <Link
+              href="/bot"
+              className="p-4 rounded-[20px] bg-white/[0.03] hover:bg-white/[0.06] border border-white/10 transition space-y-1.5 group"
+            >
+              <div className="flex items-center justify-between font-bold text-white">
+                <span className="flex items-center gap-2">
+                  <Bot className="w-4 h-4 text-emerald-400 shrink-0" /> Saqib MD Bot Cluster
                 </span>
-                <h3 className="font-bold text-white">Web, Bots &amp; Security Expansion</h3>
-                <p className="text-zinc-400 leading-relaxed">
-                  Expanded into Next.js web applications, heavy backend clusters, Saqib MD Bot, and
-                  cyber security hardening.
-                </p>
+                <ArrowRight className="w-4 h-4 text-zinc-500 group-hover:text-white" />
               </div>
-              <div className="p-4 rounded-[20px] bg-white/[0.03] border border-white/10 space-y-1.5">
-                <span className="inline-block px-2.5 py-0.5 rounded-full bg-cyan-500/15 text-cyan-300 text-[11px] font-mono">
-                  Phase 03 · Authority
+              <p className="text-zinc-400">
+                24/7 multi-device WhatsApp automation bot with instant pairing portal.
+              </p>
+            </Link>
+
+            <Link
+              href="/tools"
+              className="p-4 rounded-[20px] bg-white/[0.03] hover:bg-white/[0.06] border border-white/10 transition space-y-1.5 group"
+            >
+              <div className="flex items-center justify-between font-bold text-white">
+                <span className="flex items-center gap-2">
+                  <Terminal className="w-4 h-4 text-cyan-400 shrink-0" /> 20+ Web Tools OS
                 </span>
-                <h3 className="font-bold text-white">Father of AI &amp; SEO Blueprint</h3>
-                <p className="text-zinc-400 leading-relaxed">
-                  Adopted structured Schema.org graphs, Answer Engine Optimization (AEO), and clean
-                  entity resolution across search engines.
-                </p>
+                <ArrowRight className="w-4 h-4 text-zinc-500 group-hover:text-white" />
               </div>
-              <div className="p-4 rounded-[20px] bg-white/[0.03] border border-white/10 space-y-1.5">
-                <span className="inline-block px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 text-[11px] font-mono">
-                  Phase 04 · 2026+
+              <p className="text-zinc-400">
+                Privacy-first browser developer utilities, sandboxes, and security helpers.
+              </p>
+            </Link>
+
+            <Link
+              href="/father-of-ai-in-pakistan"
+              className="p-4 rounded-[20px] bg-white/[0.03] hover:bg-white/[0.06] border border-white/10 transition space-y-1.5 group"
+            >
+              <div className="flex items-center justify-between font-bold text-white">
+                <span className="flex items-center gap-2">
+                  <ShieldCheck className="w-4 h-4 text-rose-400 shrink-0" /> Father of AI in Pakistan
                 </span>
-                <h3 className="font-bold text-white">Canonical Dark Empire Portfolio</h3>
-                <p className="text-zinc-400 leading-relaxed">
-                  Published permanently at mrsaqib.me/dark-empire-portfolio honoring Salar x Saqib
-                  as the Fathers of Dark Empire.
-                </p>
+                <ArrowRight className="w-4 h-4 text-zinc-500 group-hover:text-white" />
               </div>
-            </div>
-          </section>
+              <p className="text-zinc-400">
+                AI research dossier and free prompt engineering hub on mrsaqib.me.
+              </p>
+            </Link>
+          </div>
 
-          {/* SECTION 6 — E-E-A-T VERIFICATION */}
-          <section
-            id="eeat-verification"
-            className="scroll-mt-10 rounded-[26px] sm:rounded-[32px] border border-white/10 bg-zinc-950/75 p-5 sm:p-8 space-y-4"
-          >
-            <h2 className="text-[20px] sm:text-[26px] font-bold tracking-[-0.03em] text-white flex items-center gap-2.5">
-              <ShieldCheck className="w-5 h-5 sm:w-6 sm:h-6 text-emerald-400 shrink-0" />
-              <span>6. E-E-A-T &amp; Entity Verification</span>
-            </h2>
-            <dl className="grid grid-cols-2 gap-2.5 sm:gap-4 text-[11.5px] sm:text-[13.5px]">
-              <div className="min-w-0 p-3 sm:p-4 rounded-[20px] bg-white/[0.03] border border-white/10 space-y-1">
-                <dt className="text-rose-300 font-bold text-[10.5px] sm:text-[11px] uppercase tracking-wider">
-                  Experience
-                </dt>
-                <dd className="text-zinc-300 leading-relaxed pt-0.5 break-words">
-                  Live production apps, developer utilities (/tools), and multi-device bot systems.
-                </dd>
-              </div>
-              <div className="min-w-0 p-3 sm:p-4 rounded-[20px] bg-white/[0.03] border border-white/10 space-y-1">
-                <dt className="text-amber-300 font-bold text-[10.5px] sm:text-[11px] uppercase tracking-wider">
-                  Expertise
-                </dt>
-                <dd className="text-zinc-300 leading-relaxed pt-0.5 break-words">
-                  Next.js 15, TypeScript, heavy Node.js/PostgreSQL backends &amp; technical SEO.
-                </dd>
-              </div>
-              <div className="min-w-0 p-3 sm:p-4 rounded-[20px] bg-white/[0.03] border border-white/10 space-y-1">
-                <dt className="text-cyan-300 font-bold text-[10.5px] sm:text-[11px] uppercase tracking-wider">
-                  Authoritativeness
-                </dt>
-                <dd className="text-zinc-300 leading-relaxed pt-0.5 break-words">
-                  Linked canonical entity graph across /press, /father-of-ai-in-pakistan &amp; GitHub.
-                </dd>
-              </div>
-              <div className="min-w-0 p-3 sm:p-4 rounded-[20px] bg-white/[0.03] border border-white/10 space-y-1">
-                <dt className="text-emerald-300 font-bold text-[10.5px] sm:text-[11px] uppercase tracking-wider">
-                  Trustworthiness
-                </dt>
-                <dd className="text-zinc-300 leading-relaxed pt-0.5 break-words">
-                  Clear attribution for Salar x Saqib with verified canonical links and direct contact.
-                </dd>
-              </div>
-            </dl>
-          </section>
-
-          {/* SECTION 7 — FAQ */}
-          <section
-            id="faq"
-            className="scroll-mt-10 rounded-[26px] sm:rounded-[32px] border border-white/10 bg-zinc-950/75 p-5 sm:p-8 space-y-4"
-          >
-            <h2 className="text-[20px] sm:text-[26px] font-bold tracking-[-0.03em] text-white">
-              7. Comprehensive FAQ (Dark Empire &amp; AEO Reference)
-            </h2>
-            <div className="space-y-2.5">
-              {FAQ_ITEMS.map((item) => (
-                <div
-                  key={item.q}
-                  className="p-4 rounded-[20px] bg-white/[0.03] border border-white/10 space-y-1.5"
-                >
-                  <h3 className="text-[14px] sm:text-[15.5px] font-bold text-white">{item.q}</h3>
-                  <p className="text-[12.5px] sm:text-[14px] text-zinc-400 leading-relaxed">
-                    {item.a}
-                  </p>
-                </div>
-              ))}
-            </div>
-          </section>
-
-          {/* SECTION 9 — VERIFIED CROSS-REFERENCES */}
-          <section
-            id="authorities"
-            className="scroll-mt-10 rounded-[26px] sm:rounded-[32px] border border-white/10 bg-zinc-950/75 p-5 sm:p-8 space-y-4"
-          >
-            <h2 className="text-[19px] sm:text-[24px] font-bold tracking-[-0.025em] text-white flex items-center gap-2">
-              <Globe className="w-5 h-5 text-cyan-400" />
-              <span>8. Verified Cross-References &amp; Portals</span>
-            </h2>
-            <div className="flex flex-wrap gap-2 text-[12px]">
-              <Link
-                href="/"
-                className="px-3.5 py-1.5 rounded-full bg-white/10 hover:bg-white/15 text-white font-semibold transition"
-              >
-                www.mrsaqib.me
-              </Link>
-              <Link
-                href="/father-of-ai-in-pakistan"
-                className="px-3.5 py-1.5 rounded-full bg-rose-500/15 hover:bg-rose-500/25 border border-rose-500/30 text-rose-200 font-semibold transition"
-              >
-                Father of AI in Pakistan
-              </Link>
-              <Link
-                href="/web-developer-gojra"
-                className="px-3.5 py-1.5 rounded-full bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/30 text-amber-200 font-semibold transition"
-              >
-                Gojra Web Desk
-              </Link>
-              <Link
-                href="/press"
-                className="px-3.5 py-1.5 rounded-full bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-500/30 text-cyan-200 font-semibold transition"
-              >
-                Official Press Kit
-              </Link>
-              <Link
-                href="/tools"
-                className="px-3.5 py-1.5 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 text-zinc-200 font-semibold transition"
-              >
-                Developer Tools OS
-              </Link>
-            </div>
-
-            <div className="pt-2 flex flex-wrap gap-2.5">
-              <a
-                href="https://wa.me/923478936242"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/30 text-emerald-300 font-semibold text-xs transition"
-              >
-                <FaWhatsapp className="w-4 h-4" />
-                <span>WhatsApp: +92 347 8936242</span>
-              </a>
-              <a
-                href="https://github.com/mr-saqib-242"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 text-zinc-200 font-semibold text-xs transition"
-              >
-                <FaGithub className="w-4 h-4" />
-                <span>GitHub: @mr-saqib-242</span>
-              </a>
-            </div>
-          </section>
-        </article>
+          <div className="pt-2 flex flex-wrap gap-2.5">
+            <a
+              href="https://wa.me/923478936242"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/30 text-emerald-300 font-semibold text-xs transition"
+            >
+              <FaWhatsapp className="w-4 h-4" />
+              <span>WhatsApp: +92 347 8936242</span>
+            </a>
+            <a
+              href="https://github.com/mr-saqib-242"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 text-zinc-200 font-semibold text-xs transition"
+            >
+              <FaGithub className="w-4 h-4" />
+              <span>GitHub: @mr-saqib-242</span>
+            </a>
+          </div>
+        </section>
       </main>
 
-      {/* ====================================================================
-          FOOTER
-          ==================================================================== */}
+      {/* FOOTER */}
       <footer className="relative z-10 w-full max-w-[600px] mx-auto mt-10 text-center space-y-3 px-4 pb-4">
         <p className="text-[11.5px] leading-relaxed text-zinc-500">
-          Dark Empire Portfolio — Fathers of Dark Empire: Salar x Saqib (Saqib x Salu).
+          Saqib x Salu — Same Vibe · Same Goal · Forever.
         </p>
 
         <div className="pt-1 flex flex-col items-center gap-2">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/5 border border-white/10">
             <span className="w-2 h-2 rounded-full bg-rose-500" />
-            <span className="text-[12.5px] font-medium text-zinc-400">Dark Empire</span>
             <span className="text-[13px] font-bold tracking-[-0.01em] text-white">
-              Salar x Saqib
+              Saqib x Salu
             </span>
           </div>
 
@@ -1159,12 +518,6 @@ export default function DarkEmpirePortfolioPage() {
             >
               <Globe className="w-3.5 h-3.5 text-rose-500" />
               <span>mrsaqib.me</span>
-            </Link>
-            <Link
-              href="/father-of-ai-in-pakistan"
-              className="inline-flex items-center px-3.5 py-1.5 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 text-zinc-300 text-[12px] font-semibold transition"
-            >
-              Father of AI PK
             </Link>
             <Link
               href="/press"

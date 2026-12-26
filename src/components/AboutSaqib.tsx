@@ -1,5 +1,4 @@
 import React from 'react';
-import Link from 'next/link';
 import { motion } from 'motion/react';
 import { User, Briefcase, Globe, Target, Mail, Phone, Star } from 'lucide-react';
 import { _0xGlobal as _0xData } from '../core/sys';
@@ -85,35 +84,11 @@ export default function AboutSaqib() {
             className="bg-zinc-900/60 border border-white/10 rounded-3xl p-6 sm:p-8 md:p-10 backdrop-blur-md relative overflow-hidden group"
           >
             <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 opacity-50 group-hover:opacity-100 transition-opacity"></div>
-            <div className="flex flex-col sm:flex-row sm:items-center gap-5 mb-6">
-              <Link
-                href="/dark-empire-portfolio"
-                className="shrink-0 group relative w-24 h-28 rounded-2xl overflow-hidden border border-amber-400/35 shadow-[0_10px_30px_rgba(0,0,0,0.5)]"
-                title="Muhammad Saqib — Dark Empire Portfolio Portrait"
-              >
-                <img
-                  src="/images/dark-empire/saqib-empire-portrait.jpg"
-                  alt="Muhammad Saqib (Mr Saqib / mrsaqib242) — Dark Empire Portfolio Official Portrait"
-                  width={1158}
-                  height={1358}
-                  loading="lazy"
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                />
-              </Link>
-              <div className="flex items-center gap-4">
-                <div className="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center text-white shadow-[0_0_15px_rgba(255,255,255,0.2)] shrink-0">
-                  <User size={24} />
-                </div>
-                <div>
-                  <h3 className="text-2xl sm:text-3xl font-bold text-white">About {_0xData._n} (Saqib Dev)</h3>
-                  <Link
-                    href="/dark-empire-portfolio"
-                    className="text-xs font-semibold text-amber-300 hover:text-amber-200 transition-colors"
-                  >
-                    Dark Empire Portfolio · Salar x Saqib →
-                  </Link>
-                </div>
+            <div className="flex items-center gap-4 mb-6">
+              <div className="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center text-white shadow-[0_0_15px_rgba(255,255,255,0.2)]">
+                <User size={24} />
               </div>
+              <h3 className="text-2xl sm:text-3xl font-bold text-white">About {_0xData._n} (Saqib Dev)</h3>
             </div>
             <p className="text-zinc-400 text-base sm:text-lg leading-relaxed mb-6">
               Muhammad Saqib, also known as <strong className="text-white">Saqib242</strong>, <strong className="text-white">Saqib Dev</strong>, <strong className="text-white">Saqib Developer</strong>, and the brand behind <strong className="text-white">Saqib Visuals</strong>, is a young and talented creator who focuses on building modern websites, designing eye-catching visuals, and creating engaging digital content.

@@ -68,17 +68,22 @@ const nextConfig = {
       {
         source: '/fathers-of-dark-empire',
         destination: '/dark-empire-portfolio',
-        permanent: true,
+        permanent: false,
       },
       {
         source: '/dark-empire',
         destination: '/dark-empire-portfolio',
-        permanent: true,
+        permanent: false,
       },
       {
         source: '/salar-x-saqib',
         destination: '/dark-empire-portfolio',
-        permanent: true,
+        permanent: false,
+      },
+      {
+        source: '/saqib-x-salu',
+        destination: '/dark-empire-portfolio',
+        permanent: false,
       },
       {
         source: '/ai-in-pakistan',
@@ -129,6 +134,13 @@ const nextConfig = {
   },
 
   async headers() {
+    const noIndexHeader = [
+      {
+        key: 'X-Robots-Tag',
+        value: 'noindex, nofollow, noarchive, nosnippet',
+      },
+    ];
+
     return [
       {
         source: '/(.*)',
@@ -163,6 +175,12 @@ const nextConfig = {
           },
         ],
       },
+      { source: '/dark-empire-portfolio', headers: noIndexHeader },
+      { source: '/saqib-x-salu', headers: noIndexHeader },
+      { source: '/salar-x-saqib', headers: noIndexHeader },
+      { source: '/dark-empire', headers: noIndexHeader },
+      { source: '/fathers-of-dark-empire', headers: noIndexHeader },
+      { source: '/images/saqib-x-salu/:path*', headers: noIndexHeader },
     ];
   },
 };

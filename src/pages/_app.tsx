@@ -68,26 +68,14 @@ export default function MyApp({ Component, pageProps }: AppProps) {
         "@id": "https://www.mrsaqib.me/#website",
         "url": "https://www.mrsaqib.me",
         "name": "Mr Saqib (Muhammad Saqib) Developer Portfolio",
-        "alternateName": ["Mr Saqib", "mrsaqib242", "Saqib 242", "Saqib Visuals", "Dark Empire Portfolio", "mrsaqib.me"],
-        "image": [
-          {
-            "@type": "ImageObject",
-            "@id": "https://www.mrsaqib.me/#portrait",
-            "url": "https://www.mrsaqib.me/avatar.png",
-            "contentUrl": "https://www.mrsaqib.me/avatar.png",
-            "caption": "Muhammad Saqib (Mr Saqib / mrsaqib242) Official Portrait"
-          },
-          {
-            "@type": "ImageObject",
-            "@id": "https://www.mrsaqib.me/#dark-empire-portrait",
-            "url": "https://www.mrsaqib.me/images/dark-empire/saqib-empire-portrait.jpg",
-            "contentUrl": "https://www.mrsaqib.me/images/dark-empire/saqib-empire-portrait.jpg",
-            "width": 1158,
-            "height": 1358,
-            "encodingFormat": "image/jpeg",
-            "caption": "Muhammad Saqib (Mr Saqib / mrsaqib242) — Dark Empire Portfolio Signature Portrait"
-          }
-        ],
+        "alternateName": ["Mr Saqib", "mrsaqib242", "Saqib 242", "Saqib Visuals", "mrsaqib.me"],
+        "image": {
+          "@type": "ImageObject",
+          "@id": "https://www.mrsaqib.me/#portrait",
+          "url": "https://www.mrsaqib.me/avatar.png",
+          "contentUrl": "https://www.mrsaqib.me/avatar.png",
+          "caption": "Muhammad Saqib (Mr Saqib / mrsaqib242) Official Portrait"
+        },
         "publisher": { "@id": "https://www.mrsaqib.me/#person" }
       },
       {
@@ -96,11 +84,9 @@ export default function MyApp({ Component, pageProps }: AppProps) {
         "name": "Muhammad Saqib",
         "givenName": "Muhammad",
         "familyName": "Saqib",
-        "alternateName": ["Mr Saqib", "mrsaqib242", "Saqib 242", "Saqib Dev", "Saqib Visuals", "mr_saqib242", "Salar x Saqib"],
+        "alternateName": ["Mr Saqib", "mrsaqib242", "Saqib 242", "Saqib Dev", "Saqib Visuals", "mr_saqib242"],
         "image": [
-          { "@id": "https://www.mrsaqib.me/#dark-empire-portrait" },
           { "@id": "https://www.mrsaqib.me/#portrait" },
-          "https://www.mrsaqib.me/images/dark-empire/saqib-empire-portrait.jpg",
           "https://www.mrsaqib.me/avatar.png",
           "https://ik.imagekit.io/mrsaqib/mrsaqib242-img1_yPzIc8MWvY.png"
         ],
@@ -118,14 +104,7 @@ export default function MyApp({ Component, pageProps }: AppProps) {
           "addressRegion": "Punjab",
           "addressCountry": "PK"
         },
-        "memberOf": {
-          "@type": "Organization",
-          "name": "Dark Empire",
-          "alternateName": ["Dark Empire Portfolio", "Fathers of Dark Empire", "Salar x Saqib"],
-          "url": "https://www.mrsaqib.me/dark-empire-portfolio"
-        },
         "sameAs": [
-          "https://www.mrsaqib.me/dark-empire-portfolio",
           "https://github.com/mr-saqib-242",
           "https://github.com/mrsaqib242",
           "https://github.com/techai342",
